@@ -1,0 +1,66 @@
+# CMS provider type (Prscrbr_Type / Rndrng_Prvdr_Type) -> specialty family.
+# served: Forus says it serves these today (dermatology first, then GI and autoimmune; allergy practices are customers).
+# Source: Fierce Healthcare, "Forus secures $150M series C", 2026-09-08.
+families:
+  dermatology:
+    label: Dermatology
+    served: true
+    types: [Dermatology, Micrographic Dermatologic Surgery (MDS)]
+  gastroenterology:
+    label: Gastroenterology
+    served: true
+    types: [Gastroenterology, Hepatology]
+  rheumatology:
+    label: Rheumatology
+    served: true
+    types: [Rheumatology]
+  allergy_immunology:
+    label: Allergy and immunology
+    served: true
+    types: [Allergy/ Immunology, Allergy/Immunology, Clinical and Laboratory Immunology]
+  oncology:
+    label: Oncology and hematology
+    types: [Hematology-Oncology, Medical Oncology, Hematology, Gynecological Oncology, Radiation Oncology,
+            Surgical Oncology, Pediatric Hematology-Oncology, Hematopoietic Cell Transplantation and Cellular Therapy]
+  neurology:
+    label: Neurology
+    types: [Neurology, Neuropsychiatry, Clinical Neurophysiology, Neuromuscular Medicine, Pediatric Neurology]
+  cardiology:
+    label: Cardiology
+    types: [Cardiology, Interventional Cardiology, Cardiac Electrophysiology, Advanced Heart Failure and Transplant Cardiology,
+            Pediatric Cardiology]
+  endocrinology:
+    label: Endocrinology and metabolic
+    types: [Endocrinology, Pediatric Endocrinology, Obesity Medicine]
+  urology:
+    label: Urology
+    types: [Urology]
+  ophthalmology:
+    label: Ophthalmology
+    types: [Ophthalmology, Optometry]
+  pulmonology:
+    label: Pulmonology
+    types: [Pulmonary Disease, Critical Care (Intensivists), Sleep Medicine]
+  nephrology:
+    label: Nephrology
+    types: [Nephrology]
+  infectious_disease:
+    label: Infectious disease
+    types: [Infectious Disease]
+  psychiatry:
+    label: Psychiatry
+    types: [Psychiatry, Psychiatry & Neurology, Child & Adolescent Psychiatry, Geriatric Psychiatry, Addiction Medicine]
+  primary_care:
+    label: Primary care
+    types: [Internal Medicine, Family Practice, Family Medicine, General Practice, Geriatric Medicine, Preventive Medicine,
+            Pediatric Medicine, Pediatrics]
+  obgyn:
+    label: OB/GYN
+    types: [Obstetrics & Gynecology, Obstetrics/Gynecology, Gynecology]
+  ent:
+    label: Ear, nose and throat
+    types: [Otolaryngology]
+# Not specialties a network could "enter": they sit inside the families above or outside physician practice.
+not_scored:
+  np_pa: [Nurse Practitioner, Physician Assistant, Certified Clinical Nurse Specialist, Clinical Nurse Specialist]
+min_prescribers: 300

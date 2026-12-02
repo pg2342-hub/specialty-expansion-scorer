@@ -1,0 +1,46 @@
+name: live data
+on:
+  workflow_dispatch:
+    inputs:
+      skip_claude:
+        description: "Refresh the CMS data and scores only"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: CMS Part D and Part B spending by drug (pick the high-cost drugs)
+        run: python scripts/fetch_spending.py
+      - name: Prescribers of every high-cost drug (Part D by provider and drug, Part B by provider and service)
+        run: python scripts/fetch_prescribers.py
+      - name: Part D formulary prior-auth flags, matched through RxNorm
+        run: python scripts/fetch_formulary.py
+      - name: Score the specialties
+        run: python scripts/build_scores.py
+      - name: Claude writes the CEO memo (3 runs, number guard)
+        if: ${{ !inputs.skip_claude }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "Add the ANTHROPIC_API_KEY repository secret first"; exit 1; }
+          python scripts/write_memo.py
+      - name: Tests and demo
+        run: |
+          python -m pytest -q tests
+          if [ -f scripts/build_demo.py ]; then python scripts/build_demo.py; fi
+      - name: Commit the results
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add data runs docs
+          git commit -m "Record the live CMS pull, scores and memo runs" || echo "nothing to commit"
+          git push

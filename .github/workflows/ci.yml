@@ -1,0 +1,23 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: python -m pytest -q tests
+      - name: Rebuild the scores from the committed data (must match)
+        if: hashFiles('data/by_specialty.csv') != ''
+        run: |
+          python scripts/build_scores.py
+          git diff --exit-code data/scores.json
+      - name: Recorded memo runs still pass the number guard
+        if: hashFiles('runs/memo_runs.json') != ''
+        run: python scripts/check_memos.py

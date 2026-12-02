@@ -1,0 +1,6 @@
+# Default weights for the composite score (they sum to 1). The demo page lets you change them.
+spend: 0.30          # Medicare spend on high-cost drugs written or given by the specialty (Part D + Part B)
+prescribers: 0.20    # prescribers with at least one high-cost drug above CMS's 11-claim floor
+per_prescriber: 0.15 # spend per prescriber: how much access work lands on each office
+pa_share: 0.25       # share of Part D formularies requiring prior authorization, weighted by the specialty's claims
+growth: 0.10         # two-year spend growth of the specialty's drug mix
