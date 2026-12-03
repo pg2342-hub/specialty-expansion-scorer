@@ -99,6 +99,34 @@ def memo_block(runs: dict | None, scores: dict) -> str:
             f'<th>Time</th><th>Cost</th></tr></thead><tbody>{runrows}</tbody></table></div>')
 
 
+def first_try() -> str:
+    p = ROOT / "runs" / "first_try" / "memo_runs.json"
+    if not p.exists():
+        return ""
+    rs = json.loads(p.read_text())["runs"]
+    passed = sum(r["guard"]["passed"] for r in rs)
+    nums = [b["number"] for r in rs for b in r["guard"]["bad_numbers"]]
+    keys = sorted({b["metric"] for r in rs for b in r["guard"]["bad_metrics"]})
+    return ('<h3 class="sub">What the guard caught on the first runs</h3>'
+            f'<p class="note">On the first three runs only {passed} of {len(rs)} memos passed. One computed a number that is not in the data '
+            f'({E(", ".join(nums))}, the share of oncology spend outside the top tenth of prescribers), and two cited metrics by names the table does not have '
+            f'({E(", ".join(keys[:4]))}). The prompt now lists the exact metric keys and says not to compute new numbers; '
+            'after that change all three runs passed. The first runs are kept in <code>runs/first_try</code>.</p>')
+
+
+def limits(scores: dict) -> str:
+    cov = scores.get("coverage", {})
+    nppa = dict(scores.get("unmapped_top", [])).get("np_pa", 0)
+    return ('<ul class="lim">'
+            '<li><b>Medicare is older than the market.</b> Dermatology and GI drugs are used heavily by younger, commercially insured patients, '
+            'which is likely why GI and allergy rank low in the back-test. Commercial claims data would sharpen this.</li>'
+            f'<li><b>Part B is undercounted.</b> The practitioner file carries {pct(cov.get("part_b", {}).get("share_visible"))} of national Part B spend on these drugs; '
+            'the rest is billed by hospital outpatient departments. Oncology carries most of that, so its lead is if anything understated.</li>'
+            f'<li><b>Nurse practitioners and physician assistants</b> write {money(nppa)} of the high-cost spend but CMS does not say which specialty they work in, so it is left out of every family.</li>'
+            '<li><b>Prior-auth share</b> counts a formulary as requiring PA when any listed form of the drug needs it. Specialty drugs almost always do, '
+            'so the metric mostly separates protected classes (HIV, psychiatric) from the rest.</li></ul>')
+
+
 def backtest(scores: dict) -> str:
     rows = scores["ranks"]["all"]
     n = len(rows)
@@ -185,6 +213,7 @@ CSS = """
 .kd{background:var(--green)}.kb{background:var(--green-wash);border:1px solid var(--green)}
 tr.sv td{color:var(--ink-2)}
 .two{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:20px}
+.sub{font:300 20px/1.25 var(--serif);margin:24px 0 6px}.lim{padding-left:20px;max-width:44em;font-size:15px}.lim li{margin-bottom:10px}.lim b{font-weight:500}
 .steps{padding-left:20px;max-width:44em;font-size:15px}.steps li{margin-bottom:10px}
 @media (max-width:1000px){.layout{grid-template-columns:minmax(0,1fr);gap:0}.side{position:static;margin-top:48px}}
 @media (max-width:760px){.desk{grid-template-columns:minmax(0,1fr)}.knobs{border-right:0;border-bottom:1px solid var(--rule)}
@@ -231,13 +260,14 @@ def main() -> None:
 </section>
 <div class="layout"><div class="content">
 <section id="spend"><h2>Where the high-cost drugs are</h2>{spend_chart(scored)}</section>
-<section id="memo"><h2>The recommendation</h2>{memo_block(runs, scores)}</section>
+<section id="memo"><h2>The recommendation</h2>{memo_block(runs, scores)}{first_try()}</section>
 <section id="backtest"><h2>Back-test on the served specialties</h2>{backtest(scores)}</section>
 <section id="targets"><h2>First wave for {E(scores["targets"]["label"].lower())}</h2>{targets(scores)}</section>
 <section id="method"><h2>How the score works</h2>{method(scores)}</section>
+<section id="limits"><h2>Limits</h2>{limits(scores)}</section>
 </div>
 <aside class="side" aria-label="About this build">
-<nav aria-label="On this page"><a href="#spend">Where the drugs are</a><a href="#memo">The recommendation</a><a href="#backtest">Back-test</a><a href="#targets">First wave</a><a href="#method">How it works</a></nav>
+<nav aria-label="On this page"><a href="#spend">Where the drugs are</a><a href="#memo">The recommendation</a><a href="#backtest">Back-test</a><a href="#targets">First wave</a><a href="#method">How it works</a><a href="#limits">Limits</a></nav>
 <div><h3>Data</h3><p>All numbers are public CMS data: Part D and Part B Spending by Drug, Part D Prescribers by Provider and Drug, Physician and Other Practitioners by Provider and Service, and the quarterly Part D formulary file, matched with NLM RxNav. Medicare is a proxy for the whole market. No company's internal data is used. Which specialties are served comes from press coverage.</p></div>
 <div><h3>Run it yourself</h3><p>Python 3.12. The CMS pulls run in GitHub Actions.</p><pre>pip install -r requirements.txt
 python scripts/build_scores.py
