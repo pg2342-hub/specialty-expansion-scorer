@@ -1,0 +1,13 @@
+CANDIDATES (not yet served), ranked by the composite score:
+- oncology (Oncology and hematology): score 0.89; spend $25.2B (Part D $23.1B, Part B $2.1B); prescribers 11,598; per_prescriber $2M; pa_share 99%; growth 40%; top_drugs Revlimid, Lenalidomide, Imbruvica
+- cardiology (Cardiology): score 0.73; spend $3.1B (Part D $3.1B, Part B $9M); prescribers 2,391; per_prescriber $1M; pa_share 99%; growth 87%; top_drugs Vyndamax, Opsumit, Adempas
+- pulmonology (Pulmonology): score 0.73; spend $4.8B (Part D $4.7B, Part B $38M); prescribers 6,485; per_prescriber $734,522; pa_share 99%; growth 46%; top_drugs Ofev, Opsumit, Trikafta
+- neurology (Neurology): score 0.69; spend $5.8B (Part D $5.7B, Part B $165M); prescribers 7,886; per_prescriber $738,899; pa_share 70%; growth 58%; top_drugs Kesimpta Pen, Gammagard Liquid, Gamunex-C
+- urology (Urology): score 0.64; spend $2.1B (Part D $2.1B, Part B $7M); prescribers 2,538; per_prescriber $845,032; pa_share 98%; growth 55%; top_drugs Xtandi, Erleada, Orgovyx
+- primary_care (Primary care): score 0.63; spend $8.1B (Part D $7.3B, Part B $800M); prescribers 19,851; per_prescriber $409,790; pa_share 39%; growth 39%; top_drugs Biktarvy, Humira(Cf) Pen, Enbrel Sureclick
+SERVED TODAY (benchmark):
+- rheumatology (Rheumatology): spend $8.3B; prescribers 4,841; per_prescriber $2M; pa_share 98%; rank 2 of 16 in the back-test over all families
+- dermatology (Dermatology): spend $3.0B; prescribers 7,357; per_prescriber $402,008; pa_share 99%; rank 5 of 16 in the back-test over all families
+- allergy_immunology (Allergy and immunology): spend $1.2B; prescribers 2,501; per_prescriber $462,821; pa_share 99%; rank 10 of 16 in the back-test over all families
+- gastroenterology (Gastroenterology): spend $1.4B; prescribers 4,886; per_prescriber $290,733; pa_share 74%; rank 11 of 16 in the back-test over all families
+TOP CANDIDATE DETAIL (oncology): top_decile_share 35% of spend sits with the top tenth of prescribers; top_states CA 10%, FL 9%, TX 7%, NY 6%, PA 5%

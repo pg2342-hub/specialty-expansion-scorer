@@ -1,0 +1,34 @@
+name: memo runs
+on:
+  push:
+    branches: [main]
+    paths: [".github/memo-run.txt"]   # edit this file to re-record the Claude memos on the committed scores
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  memo:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Claude writes the CEO memo (3 runs, number guard)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "Add the ANTHROPIC_API_KEY repository secret first"; exit 1; }
+          python scripts/write_memo.py
+      - name: Tests and demo
+        run: |
+          python -m pytest -q tests
+          python scripts/build_demo.py
+      - name: Commit the results
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add -A runs docs
+          git commit -m "Record the Claude memo runs and rebuild the demo" || echo "nothing to commit"
+          git push

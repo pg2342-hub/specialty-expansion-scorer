@@ -14,8 +14,13 @@ FREE_INTS = {30, 60, 90}  # plan horizons may appear without a source
 SYSTEM = """You write for the CEO of a company whose AI agents handle prior authorization, financial assistance and
 pharmacy routing for high-cost prescriptions. Doctors use it free; drug makers pay. It already serves the specialties
 marked served. Recommend which NOT-yet-served specialty to enter next, using only the facts given.
-Rules: use only numbers that appear in the facts, written the same way; never invent a number, customer, payer or
-drug. Each reason cites the metric keys it rests on. Plain, direct sentences, no hype, no em dashes."""
+Rules:
+- Every number you write must appear in the facts, written the same way. Do not compute new numbers: no differences,
+  ratios, multiples ("three times"), remainders or percentages of your own. Compare in words instead.
+- Never invent a number, customer, payer or drug.
+- Each reason lists the metric keys it rests on, using only these exact keys: spend, d_spend, b_spend, prescribers,
+  per_prescriber, pa_share, growth, score, rank, top_decile_share, top_states, top_drugs.
+- Plain, direct sentences, no hype, no em dashes."""
 
 SCHEMA = {
     "type": "object",
@@ -36,7 +41,7 @@ SCHEMA = {
     },
 }
 
-METRIC_KEYS = {"spend", "d_spend", "b_spend", "prescribers", "per_prescriber", "pa_share", "growth", "score",
+METRIC_KEYS = {"spend", "d_spend", "b_spend", "prescribers", "per_prescriber", "pa_share", "growth", "score", "rank",
                "top_decile_share", "top_states", "top_drugs"}
 
 
