@@ -134,7 +134,8 @@ def limits(scores: dict) -> str:
             'the rest is billed by hospital outpatient departments. Oncology carries most of that, so its lead is if anything understated.</li>'
             f'<li><b>Nurse practitioners and physician assistants</b> write {money(nppa)} of the high-cost spend but CMS does not say which specialty they work in, so it is left out of every family.</li>'
             '<li><b>Prior-auth share</b> counts a formulary as requiring PA when any listed form of the drug needs it. Specialty drugs almost always do, '
-            'so the metric mostly separates protected classes (HIV, psychiatric) from the rest.</li></ul>')
+            'so the metric mostly separates protected classes (HIV, psychiatric) from the rest.</li>'
+            '<li><b>The guard checks numbers, not comparisons.</b> The recorded memos round oncology\'s $2.2M and rheumatology\'s $1.7M per prescriber both to $2M and call them the same; the scored table has the exact figures.</li></ul>')
 
 
 def backtest(scores: dict) -> str:

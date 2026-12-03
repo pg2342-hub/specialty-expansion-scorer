@@ -27,4 +27,4 @@ The CMS, RxNav and Anthropic hosts run from GitHub Actions (`.github/workflows/l
 
 ## Data note
 
-All counts are public CMS data. CMS hides any provider and drug pair under 11 claims (Part D) or 11 beneficiaries (Part B), so small prescribers are missing; `data/coverage.json` says how much of national spend is visible. Part B national spend includes hospital outpatient billing that the practitioner file does not carry. Medicare is a proxy for the commercial market. Nothing here uses any company's internal data.
+All counts are public CMS data. CMS hides any provider and drug pair under 11 claims (Part D) or 11 beneficiaries (Part B), so small prescribers are missing; `data/coverage.json` says how much of national spend is visible. Part B national spend includes hospital outpatient billing that the practitioner file does not carry. Medicare is a proxy for the commercial market. Nothing here uses any company's internal data. The memo guard checks numbers, not comparisons: the recorded memos round oncology's $2.2M and rheumatology's $1.7M per prescriber both to $2M and call them the same.
