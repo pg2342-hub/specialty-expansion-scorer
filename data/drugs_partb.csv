@@ -1,0 +1,800 @@
+part,hcpcs,brand,generic,spend,spend_prior,benes,per_bene,high_cost
+B,90371,HyperHEP B*,Hepatitis B Immune Globulin*,53811.85,76696.89,52,1034.84,False
+B,90375,HyperRAB*,Rabies Immune Globulin/PF*,10531197.21,8826899.47,3618,2910.78,False
+B,90377,Kedrab,Rabies Immune Globulin/PF,2704770.81,713054.99,1023,2643.96,False
+B,90632,Havrix*,Hepatitis A Virus Vaccine/PF*,5938.06,4945.47,84,70.69,False
+B,90653,Fluad *,Flu Vacc TS(65up)/Mf59c/PF*,302904588.0,220713.69,3768112,80.39,False
+B,90656,Afluria *,Flu Vaccin TS 5yr Up/PF*,12757053.76,93738.25,572197,22.29,False
+B,90657,Afluria Trivalent  (90657)*,Flu Vacc TS  (6 Mos Up)*,53322.69,2062.93,781,68.27,False
+B,90658,Afluria Trivalent  (90658)*,Flu Vacc TS  (6 Mos Up)*,2681060.95,3092.39,110344,24.3,False
+B,90660,Flumist Quad,Flu Vacc Qv Live (2-49yrs),5916.56,563.56,158,37.45,False
+B,90661,Flucelvax Trivalent *,Flu Vac TS  (6ms Up) CELl*,13321948.99,10484.72,368645,36.14,False
+B,90662,Fluzone High-Dose *,Flu Vacc TS(65yr Up)/PF*,560437409.2,541191611.5,6956496,80.56,False
+B,90670,Prevnar 13,Pneumoc 13-Val Conj-Dip Crm/PF,3634911.5,55181214.98,15753,230.74,False
+B,90671,Vaxneuvance,Pneumoc 15-Val Conj-Dip Crm/PF,3614802.22,5843123.82,15785,229.0,False
+B,90673,Flublok *,Flu Vac Tv (18yr Up)rcm/PF*,21878827.63,795.03,292138,74.89,False
+B,90675,Imovax Rabies Vaccine*,"Rabies Vacc, Human Diploid/PF*",6175724.75,4466167.02,6120,1009.11,False
+B,90677,Prevnar 20,Pneumoc 20-Val Conj-Dip Crm/PF,524656641.6,340356341.1,1840975,284.99,False
+B,90684,Capvaxive,Pneumoc 21-Val Conj-Dip Crm/PF,10672527.65,0.0,33509,318.5,False
+B,90714,Tdvax*,"Tetanus, Diphtheria Tox,adult*",1396261.39,1654307.23,49876,27.99,False
+B,90715,Adacel TDAP*,"Diph,pertuss(Acell),tet Vac/PF*",3361294.55,2338103.27,88730,37.88,False
+B,90732,Pneumovax 23,Pneumococcal 23-Val P-Sac Vac,13433735.34,92528579.03,104998,127.94,False
+B,90739,Heplisav-B,Hepatitis B Vaccine/CPG1018/PF,12819155.71,14638878.45,43006,298.08,False
+B,90740,Engerix-B Adult (90740)*,Hepatitis B Virus Vaccine/PF*,623151.59,794906.13,2075,300.31,False
+B,90743,Engerix-B Pediatric-Adolescent (90743)*,Hepatitis B Virus Vaccine/PF*,5222.26,2358.81,71,73.55,False
+B,90744,Engerix-B Pediatric-Adolescent (90744)*,Hepatitis B Virus Vaccine/PF*,19335.51,17937.69,270,71.61,False
+B,90746,Engerix-B Adult (90746)*,Hepatitis B Virus Vaccine/PF*,2836742.14,3548913.66,27388,103.58,False
+B,90747,Engerix-B Adult (90747)*,Hepatitis B Virus Vaccine/PF*,7612143.04,8631021.97,25437,299.25,False
+B,90759,Prehevbrio,"Hepatitis B Virus Vac S,m,l/PF",103440.84,3520.11,1000,103.44,False
+B,91304,Novavax Covid  (Eua)*,Covid Vac  Xbb.1.5/Adj/PF*,19688837.38,3.26,122756,160.39,False
+B,91318,PFizer Covid (6m-4y)eua*,Covid Vac (6mo-4y)raxt/PF*,140909.25,0.0,1683,83.73,False
+B,91319,PFizer Covid (5-11y)eua*,Covid Vac  (5-11y)raxt/PF*,83265.37,0.0,989,84.19,False
+B,91320,Comirnaty *,Covid Vac (12up)(Raxt)/PF*,696321610.6,0.0,4283296,162.57,False
+B,91321,Moderna Covid (6m-11y)eua*,Covid Vac (6m-11y)andu/PF*,667106.49,0.0,4577,145.75,False
+B,91322,Spikevax,Covid Vac (12up)(Andu)/PF,596768492.1,0.0,3479068,171.53,False
+B,A9573,Elucirem*,Gadopiclenol*,1173443.32,0.0,22982,51.06,False
+B,A9575,Clariscan*,Gadoterate Meglumine*,6572192.22,5984473.98,320075,20.53,False
+B,A9576,Prohance Multipack,Gadoteridol,407439.88,405188.61,17496,23.29,False
+B,A9577,Multihance,Gadobenate Dimeglumine,683557.52,1053635.33,25306,27.01,False
+B,A9578,Multihance Multipack,Gadobenate Dimeglumine,169200.49,98681.96,6056,27.94,False
+B,A9579,Magnevist*,Gadopentetate Dimeglumine*,1057553.43,1313795.36,41908,25.24,False
+B,A9581,Eovist,Gadoxetate Disodium,1301496.25,1152164.77,7513,173.23,False
+B,A9585,Gadavist*,Gadobutrol*,6698097.95,6535732.65,224477,29.84,False
+B,A9589,Cysview,Hexaminolevulinate HCL,229319.72,814140.58,129,1777.67,False
+B,J0121,Nuzyra,Omadacycline Tosylate,3731517.84,1692372.93,445,8385.43,False
+B,J0122,Xerava,Eravacycline Di-Hydrochloride,146105.24,176422.6,59,2476.36,False
+B,J0129,Orencia*,Abatacept*,930380810.7,903326016.6,33154,28062.4,True
+B,J0131,Acetaminophen (J0131),Acetaminophen,10572.08,15612.39,1241,8.52,False
+B,J0132,Acetadote*,Acetylcysteine*,678.66,280.88,190,3.57,False
+B,J0133,Acyclovir Sodium,Acyclovir Sodium,28528.32,29190.62,167,170.83,False
+B,J0134,Acetaminophen (J0134),Acetaminophen,105411.1,0.0,21935,4.81,False
+B,J0136,Acetaminophen (J0136),Acetaminophen,113255.92,0.0,20446,5.54,False
+B,J0137,Acetaminophen (J0137),Acetaminophen,44396.85,0.0,7725,5.75,False
+B,J0153,Adenocard*,Adenosine*,262447.22,702368.46,10666,24.61,False
+B,J0171,Adrenalin*,Epinephrine*,11180.19,11648.4,2258,4.95,False
+B,J0172,Aduhelm,Aducanumab-Avwa,76130.4,603241.13,19,4006.86,False
+B,J0173,Epinephrine,Epinephrine HCL/PF,28241.74,0.0,1177,23.99,False
+B,J0174,Leqembi,Lecanemab-Irmb,90371611.03,0.0,7907,11429.32,True
+B,J0175,Kisunla,Donanemab-Azbt,5246233.76,0.0,1299,4038.67,False
+B,J0177,Eylea Hd,Aflibercept,665780687.8,0.0,66767,9971.7,False
+B,J0178,Eylea,Aflibercept,2365369089.0,3541909704.0,293280,8065.22,False
+B,J0179,Beovu,Brolucizumab-Dbll,13575490.79,42274859.23,1552,8747.09,False
+B,J0180,Fabrazyme,Agalsidase Beta,66345020.57,62283822.19,203,326822.76,True
+B,J0185,Cinvanti,Aprepitant,42285415.58,35607662.21,40602,1041.46,False
+B,J0202,Lemtrada,Alemtuzumab,2693035.44,4021632.43,25,107721.42,True
+B,J0217,Lamzede,Velmanase Alfa-Tycv,2049467.33,0.0,0,0.0,False
+B,J0218,Xenpozyme,Olipudase Alfa-Rpcp,1345196.48,0.0,0,0.0,False
+B,J0219,Nexviazyme,Avalglucosidase Alfa-Ngpt,73807183.94,33477989.57,122,604976.92,True
+B,J0221,Lumizyme,Alglucosidase Alfa,17113295.97,41371331.41,31,552041.81,True
+B,J0222,Onpattro,"Patisiran Sodium,lipid Complex",24036499.81,98102746.27,84,286148.81,True
+B,J0223,Givlaari,Givosiran Sodium,16003607.93,14866283.6,43,372176.93,True
+B,J0224,Oxlumo,Lumasiran Sodium,3667203.35,2607112.33,0,0.0,False
+B,J0225,Amvuttra,Vutrisiran Sodium,229033878.8,0.0,603,379824.01,True
+B,J0248,Veklury,Remdesivir,14633667.4,28042109.72,7399,1977.79,False
+B,J0256,Aralast NP*,Alpha-1-Proteinase Inhibitor*,131269252.9,121897493.1,1389,94506.3,True
+B,J0257,Glassia,Alpha-1-Proteinase Inhibitor,22505494.92,15749846.31,254,88604.31,True
+B,J0278,Amikacin Sulfate,Amikacin Sulfate,30388.77,34303.56,1805,16.84,False
+B,J0280,Aminophylline,Aminophylline,336621.33,438595.13,37712,8.93,False
+B,J0285,Amphotericin B,Amphotericin B,14941.63,9980.42,46,324.82,False
+B,J0289,AmbIsome*,Amphotericin B Liposome*,1807245.6,2333220.93,205,8815.83,False
+B,J0290,Ampicillin Sodium,Ampicillin Sodium,10110.89,8497.46,526,19.22,False
+B,J0291,Zemdri,Plazomicin Sulfate,165052.7,125169.08,29,5691.47,False
+B,J0295,Ampicillin-Sulbactam*,Ampicillin Sod/Sulbactam Sod*,12225.95,14062.46,580,21.08,False
+B,J0348,Eraxis*,Anidulafungin*,6593.74,17868.72,11,599.43,False
+B,J0349,Rezzayo,Rezafungin Acetate,1100128.94,0.0,107,10281.58,False
+B,J0360,Hydralazine HCL,Hydralazine HCL,5993.66,7131.74,703,8.53,False
+B,J0401,Abilify Maintena,Aripiprazole,4917837.21,5518968.08,594,8279.19,False
+B,J0402,Abilify Asimtufii,Aripiprazole,89190.88,0.0,22,4054.13,False
+B,J0456,Azithromycin*,Azithromycin*,2748.9,3352.02,450,6.11,False
+B,J0457,Azactam*,Aztreonam*,116665.37,0.0,981,118.92,False
+B,J0461,Atropine Sulfate*,Atropine Sulfate*,184194.09,182790.77,9157,20.12,False
+B,J0475,Baclofen (J0475)*,Baclofen*,17161958.05,20700931.38,6457,2657.88,False
+B,J0476,Baclofen (J0476)*,Baclofen*,3484.29,4517.12,36,96.79,False
+B,J0480,Simulect,Basiliximab,1778495.75,2208027.72,207,8591.77,False
+B,J0485,Nulojix,Belatacept,122265211.3,93760191.11,6789,18009.31,True
+B,J0490,Benlysta,Belimumab,125525138.6,112789685.9,3685,34063.81,True
+B,J0491,Saphnelo,Anifrolumab-Fnia,64586679.79,15474475.83,1877,34409.53,True
+B,J0500,Bentyl*,Dicyclomine HCL*,7394.1,11331.96,140,52.82,False
+B,J0515,Benztropine Mesylate*,Benztropine Mesylate*,898.52,3821.5,0,0.0,False
+B,J0517,Fasenra*,Benralizumab*,241276553.6,216900354.3,9899,24373.83,True
+B,J0558,Bicillin C-R,Pen G Benz/Pen G Procaine,12614.76,53529.2,66,191.13,False
+B,J0561,Bicillin L-A,Penicillin G Benzathine,2292753.76,2434151.41,3543,647.12,False
+B,J0565,Zinplava,Bezlotoxumab,7122966.4,6480135.65,1833,3885.96,False
+B,J0577,Brixadi (J0577),Buprenorphine,19431.53,0.0,14,1387.97,False
+B,J0578,Brixadi (J0578),Buprenorphine,120202.02,0.0,42,2861.95,False
+B,J0583,Angiomax*,Bivalirudin*,780.93,10756.88,15,52.06,False
+B,J0584,Crysvita,Burosumab-Twza,24173202.25,20535355.8,81,298434.6,True
+B,J0585,Botox*,Onabotulinumtoxina*,478583956.3,414805768.4,165103,2898.7,False
+B,J0586,Dysport,Abobotulinumtoxina,14159678.62,11079936.26,3906,3625.11,False
+B,J0587,Myobloc,Rimabotulinumtoxinb,7611543.9,7514865.07,3611,2107.88,False
+B,J0588,Xeomin,Incobotulinumtoxina,28640184.71,21780968.3,12164,2354.5,False
+B,J0592,Buprenex*,Buprenorphine HCL*,273.68,954.59,37,7.4,False
+B,J0594,Busulfan*,Busulfan*,55906.0,54334.45,113,494.74,False
+B,J0595,Butorphanol Tartrate,Butorphanol Tartrate,1500.29,6647.47,103,14.57,False
+B,J0596,Ruconest,"C1 Esterase Inhibitor, Recomb",45452.64,66515.03,18,2525.15,False
+B,J0597,Berinert,C1 Esterase Inhibitor,1757783.55,1081418.38,64,27465.37,True
+B,J0598,Cinryze,C1 Esterase Inhibitor,1302397.56,1293919.51,0,0.0,False
+B,J0612,Calcium Gluconate*,Calcium Gluconate*,201493.24,0.0,11987,16.81,False
+B,J0613,Calcium Gluconate-NaCl,"Calcium Gluc In NaCl, Iso-Osm",293334.32,0.0,9830,29.84,False
+B,J0630,Calcitonin-Salmon*,"Calcitonin,salmon,synthetic*",1389237.7,2106689.16,58,23952.37,True
+B,J0637,Cancidas*,Caspofungin Acetate*,14909.3,29171.64,21,709.97,False
+B,J0638,Ilaris,Canakinumab/PF,21390123.81,7130945.89,225,95067.22,True
+B,J0640,Leucovorin Calcium,Leucovorin Calcium,5825821.65,5544960.01,13722,424.56,False
+B,J0641,Fusilev*,Levoleucovorin Calcium*,118806.46,553196.75,287,413.96,False
+B,J0642,Khapzory,Levoleucovorin,1018757.22,1136988.94,110,9261.43,False
+B,J0665,Bupivacaine HCL*,Bupivacaine HCL*,325103.47,0.0,212073,1.53,False
+B,J0670,Polocaine*,Mepivacaine HCL*,14754.0,19671.48,881,16.75,False
+B,J0687,Cefazolin Sodium (J0687),Cefazolin Sodium,6391.96,0.0,1508,4.24,False
+B,J0688,Cefazolin Sodium (J0688),Cefazolin Sodium,621.85,0.0,64,9.72,False
+B,J0689,Cefazolin Sodium-Dextrose,"Cefazolin Sodium/Dextrose,Iso",35638.35,0.0,6795,5.24,False
+B,J0690,Cefazolin Sodium (J0690)*,Cefazolin Sodium*,92041.42,129126.11,15372,5.99,False
+B,J0692,Cefepime (J0692)*,Cefepime In Iso-Osm Dextrose*,190689.26,352029.52,2293,83.16,False
+B,J0694,Cefoxitin*,Cefoxitin Sodium*,17099.82,18563.32,487,35.11,False
+B,J0695,Zerbaxa,Ceftolozane/Tazobactam,279921.55,401269.8,126,2221.6,False
+B,J0696,Ceftriaxone*,Ceftriaxone In Is-Osm Dextrose*,1074671.75,1212129.76,370329,2.9,False
+B,J0697,Cefuroxime Sodium*,Cefuroxime Sodium*,481.91,6583.44,175,2.75,False
+B,J0699,Fetroja,Cefiderocol Sulfate Tosylate,43497.75,182277.3,24,1812.41,False
+B,J0701,Cefepime (J0701),Cefepime In Iso-Osm Dextrose,35029.15,0.0,700,50.04,False
+B,J0702,Betamethasone Sod Phos-Acetate*,"Betamethasone Acetate,sod Phos*",14847541.69,16367836.59,586560,25.31,False
+B,J0703,Cefepime-Dextrose,Cefepime HCL In Dextrose 5 %,53383.8,0.0,1665,32.06,False
+B,J0712,Teflaro,Ceftaroline Fosamil Acetate,230929.75,369311.03,115,2008.08,False
+B,J0713,Ceftazidime*,Ceftazidime*,60414.37,67916.61,2682,22.53,False
+B,J0714,Avycaz,Ceftazidime/Avibactam,303195.32,498950.36,87,3485.0,False
+B,J0717,Cimzia*,Certolizumab Pegol*,397650916.3,431810727.5,25557,15559.37,True
+B,J0725,Chorionic Gonadotropin*,"Chorionic Gonadotropin, Human*",336979.5,416523.5,241,1398.26,False
+B,J0735,Clonidine HCL*,Clonidine HCL/PF*,105209.02,214509.61,984,106.92,False
+B,J0736,Cleocin Phosphate*,Clindamycin Phosphate*,68957.8,0.0,11748,5.87,False
+B,J0737,Clindamycin Phosphate-D5W*,Clindamycin Phosphate/D5W*,25379.48,0.0,3893,6.52,False
+B,J0740,Cidofovir,Cidofovir,792364.48,1028276.33,304,2606.46,False
+B,J0741,Cabenuva,Cabotegravir/Rilpivirine,14947448.07,4591869.39,717,20847.21,True
+B,J0742,Recarbrio,Imipenem/Cilastatin/Relebactam,1916.08,0.0,0,0.0,False
+B,J0743,Imipenem-Cilastatin Sodium*,Imipenem/Cilastatin Sodium*,90193.27,74145.52,82,1099.92,False
+B,J0744,Cipro I.V.*,Ciprofloxacin In 5 % Dextrose*,2995.93,2265.1,525,5.71,False
+B,J0775,Xiaflex,Collagenase Clostridium Hist.,80008758.89,70414259.44,6999,11431.46,True
+B,J0780,Prochlorperazine Edisylate,Prochlorperazine Edisylate,13289.32,17241.95,1954,6.8,False
+B,J0791,Adakveo,Crizanlizumab-Tmca,26003300.29,31259411.34,419,62060.38,True
+B,J0802,Cortrophin,Corticotropin,482551.69,0.0,29,16639.71,False
+B,J0834,Cortrosyn*,Cosyntropin*,75644.61,93732.59,2826,26.77,False
+B,J0840,Crofab,"Antivenin,crotalidae Fab(Ovin)",520323.08,768113.49,48,10840.06,False
+B,J0841,Anavip,"Antivenin,crotalidae (Equine)",463305.7,197484.06,45,10295.68,False
+B,J0850,Cytogam,Cytomegalovirus Immune Globuln,2647072.11,2916412.93,97,27289.4,True
+B,J0872,Daptomycin (J0872),Daptomycin,1049838.26,0.0,475,2210.19,False
+B,J0873,Daptomycin (J0873),Daptomycin,28781.0,0.0,114,252.46,False
+B,J0874,Daptomycin-0.9% NaCl,Daptomycin In 0.9 % Sod Chlor,702.66,0.0,0,0.0,False
+B,J0875,Dalvance,Dalbavancin HCL,59483377.75,47053003.15,7974,7459.67,False
+B,J0877,Daptomycin (J0877),Daptomycin,178839.0,0.0,412,434.08,False
+B,J0878,Cubicin*,Daptomycin*,1918200.1,2492713.68,3510,546.5,False
+B,J0881,Aranesp (J0881),Darbepoetin Alfa In Polysorbat,151811090.1,176342500.6,39338,3859.15,False
+B,J0882,Aranesp (J0882),Darbepoetin Alfa In Polysorbat,156231.4,238270.52,189,826.62,False
+B,J0885,Epogen (J0885)*,Epoetin Alfa*,54084732.81,56714689.08,25234,2143.33,False
+B,J0887,Mircera (J0887),Methoxy Peg-Epoetin Beta,3354.08,0.0,15,223.61,False
+B,J0888,Mircera (J0888),Methoxy Peg-Epoetin Beta,61523.36,21395.08,105,585.94,False
+B,J0894,Dacogen*,Decitabine*,1939191.54,8003233.95,1330,1458.04,False
+B,J0895,Deferoxamine Mesylate*,Deferoxamine Mesylate*,328922.57,537834.38,174,1890.36,False
+B,J0896,Reblozyl,Luspatercept-Aamt,755278436.8,332954781.0,6466,116807.68,True
+B,J0897,Prolia*,Denosumab*,2430935308.0,2003916528.0,700724,3469.18,False
+B,J1000,Depo-Estradiol,Estradiol Cypionate,114145.79,135887.72,807,141.44,False
+B,J1010,Depo-Medrol*,MethylprednIsolone Acetate*,10310247.44,0.0,890806,11.57,False
+B,J1071,Depo-Testosterone*,Testosterone Cypionate*,1269517.98,1766687.34,31841,39.87,False
+B,J1100,Dexamethasone Sodium Phosphate*,Dexamethasone Sodium Phosp/PF*,1872568.66,2032746.16,1001353,1.87,False
+B,J1110,D.H.E.45*,Dihydroergotamine Mesylate*,11235.86,24027.3,117,96.03,False
+B,J1120,Acetazolamide Sodium,Acetazolamide Sodium,821.37,334.35,15,54.76,False
+B,J1160,Digoxin*,Digoxin*,301.51,415.66,22,13.71,False
+B,J1162,Digifab,Digoxin Immune Fab,372616.59,455688.71,28,13307.74,False
+B,J1171,Dilaudid*,Hydromorphone HCL/PF*,98542.92,0.0,932,105.73,False
+B,J1190,Dexrazoxane*,Dexrazoxane HCL*,624640.77,1033196.8,471,1326.2,False
+B,J1200,Diphenhydramine HCL,Diphenhydramine HCL,382484.35,562469.44,94224,4.06,False
+B,J1201,Quzyttir,Cetirizine HCL,966712.56,182774.94,852,1134.64,False
+B,J1203,Pombiliti,Cipaglucosidase Alfa-Atga,2693409.18,0.0,13,207185.32,True
+B,J1205,Chlorothiazide Sodium*,Chlorothiazide Sodium*,20645.44,18247.19,138,149.6,False
+B,J1212,Rimso-50,Dimethyl Sulfoxide,3687484.1,3630549.69,701,5260.32,False
+B,J1230,Methadone HCL,Methadone HCL,1568.46,1254.69,31,50.6,False
+B,J1240,Dimenhydrinate,Dimenhydrinate,3129.47,3526.16,145,21.58,False
+B,J1245,Dipyridamole,Dipyridamole,100410.45,357179.32,5413,18.55,False
+B,J1250,Dobutamine HCL*,Dobutamine HCL*,768655.06,629067.44,3870,198.62,False
+B,J1265,Dopamine HCL*,Dopamine HCL*,21648.68,18502.46,23,941.25,False
+B,J1270,Doxercalciferol*,Doxercalciferol*,10.74,0.0,12,0.9,False
+B,J1300,Soliris,Eculizumab,337421792.0,616117828.1,956,352951.67,True
+B,J1301,Radicava,Edaravone,2704989.16,18578904.05,33,81969.37,True
+B,J1302,Enjaymo,Sutimlimab-Jome,33866256.83,3199085.48,180,188145.87,True
+B,J1303,Ultomiris,Ravulizumab-Cwvz,609346340.0,263257392.4,1844,330448.12,True
+B,J1304,Qalsody,Tofersen,5842932.61,0.0,54,108202.46,True
+B,J1305,Evkeeza,Evinacumab-Dgnb,21844436.35,4166458.56,63,346737.08,True
+B,J1306,Leqvio,Inclisiran Sodium,296288761.4,28475760.21,48298,6134.6,False
+B,J1322,Vimizim,Elosulfase Alfa,2569193.55,2027234.36,0,0.0,False
+B,J1323,Elrexfio,Elranatamab-Bcmm,33099870.14,0.0,277,119494.12,True
+B,J1325,Epoprostenol Sodium*,Epoprostenol Sodium*,9926182.72,14398158.82,259,38325.03,True
+B,J1335,Ertapenem*,Ertapenem Sodium*,1431850.14,2672228.98,6668,214.73,False
+B,J1364,Erythrocin Lactobionate*,Erythromycin Lactobionate*,10306.95,0.0,90,114.52,False
+B,J1380,Delestrogen*,Estradiol Valerate*,36341.2,49944.57,524,69.35,False
+B,J1410,Premarin,"Estrogens, Conjugated",27592.99,50419.24,103,267.89,False
+B,J1430,Ethamolin,Ethanolamine Oleate,13503.58,28797.76,16,843.97,False
+B,J1437,Monoferric,Ferric DerIsomaltose,107960138.7,32393441.07,41968,2572.44,False
+B,J1439,Injectafer,Ferric Carboxymaltose,131249160.7,155020669.9,73218,1792.58,False
+B,J1440,Rebyota,"Fecal Microbiota, Live-Jslm",3820343.82,0.0,407,9386.59,False
+B,J1442,Neupogen,Filgrastim,9906866.85,14520472.74,4056,2442.52,False
+B,J1447,Granix,Tbo-Filgrastim,2885527.02,4369261.53,2992,964.41,False
+B,J1448,Cosela,Trilaciclib Dihydrochloride,20349382.58,12092253.34,797,25532.48,True
+B,J1449,Rolvedon,Eflapegrastim-Xnst,73760786.18,0.0,6293,11721.08,True
+B,J1450,Fluconazole In Dextrose*,"Fluconazole In Dextrose,Iso-Os*",923.81,596.37,56,16.5,False
+B,J1453,Emend*,Fosaprepitant Dimeglumine*,2206841.15,2823784.55,21354,103.35,False
+B,J1454,Akynzeo (J1454),Fosnetupitant/Palonosetron,24417139.81,17422484.92,7454,3275.71,False
+B,J1456,Fosaprepitant Dimeglumine,Fosaprepitant Dimeglumine,275385.19,0.0,533,516.67,False
+B,J1458,Naglazyme,Galsulfase,393377.41,0.0,0,0.0,False
+B,J1459,Privigen,Immun Glob G(Igg)/Pro/Iga 0-50,440232102.4,339372820.3,13330,33025.66,True
+B,J1460,Gamastan*,Immune Globul G (Igg)/Glycine*,74042.61,108473.25,70,1057.75,False
+B,J1551,Cutaquig,Immun Glob G(Igg)-Hipp/Maltose,11816021.47,3184641.96,230,51374.01,True
+B,J1554,Asceniv,"Immune Globulin,gamma(Igg)slra",94764370.37,16956466.29,255,371624.98,True
+B,J1555,Cuvitru,Immun Glob G(Igg)/Gly/Iga Ov50,119333398.0,91572235.31,1860,64157.74,True
+B,J1556,Bivigam,Immun Glob G(Igg)/Gly/Iga Ov50,65433016.19,55454495.55,1144,57196.69,True
+B,J1557,Gammaplex*,Immun Glob G(Igg)/Gly/Iga 0-50*,14995599.87,10223210.46,336,44629.76,True
+B,J1558,Xembify,"Immune Globulin,gamma(Igg)klhw",38480232.35,26528376.63,747,51513.03,True
+B,J1559,Hizentra,Immun Glob G(Igg)/Pro/Iga 0-50,317850494.6,270102517.7,5165,61539.3,True
+B,J1561,Gammaked*,Immune Globul G/Gly/Iga Avg 46*,544950372.4,426696863.0,15316,35580.46,True
+B,J1566,Carimune NF Nanofiltered*,Immun Globg(Igg)/Sucr/Iga Ov50*,44617898.92,36200928.01,978,45621.57,True
+B,J1568,Octagam,Immun Globg(Igg)/Malt/Iga Ov50,229671942.7,248087938.5,8749,26251.22,True
+B,J1569,Gammagard Liquid,Immun Glob G(Igg)/Gly/Iga Ov50,765054524.5,631535232.5,26102,29310.19,True
+B,J1570,Cytovene*,Ganciclovir Sodium*,211120.6,388116.41,186,1135.06,False
+B,J1571,Hepagam B,Hepatitis B Immun Glob/Maltose,20255.48,114392.54,12,1687.96,False
+B,J1575,Hyqvia,"Igg/Hyaluronidase,recombinant",78849042.77,66015696.14,1171,67334.79,True
+B,J1576,Panzyga,Immun Glob G(Igg)-Ifas/Glycine,60645463.83,0.0,1015,59749.23,True
+B,J1580,Gentamicin Sulfate*,Gentamicin Sulfate*,207626.99,161820.6,37712,5.51,False
+B,J1596,Glycopyrrolate*,Glycopyrrolate*,485.1,0.0,91,5.33,False
+B,J1602,Simponi Aria,Golimumab,329994822.6,374047498.5,33452,9864.73,False
+B,J1610,Glucagen*,Glucagon*,4763004.1,7391309.04,21431,222.25,False
+B,J1611,Glucagon Emergency Kit*,Glucagon HCL*,2348063.2,0.0,17015,138.0,False
+B,J1626,Granisetron HCL*,Granisetron HCL*,356602.21,416782.51,16477,21.64,False
+B,J1627,Sustol,Granisetron,6629675.18,4424281.06,2665,2487.68,False
+B,J1630,Haldol*,Haloperidol Lactate*,550.37,547.82,98,5.62,False
+B,J1631,Haldol Decanoate 100*,Haloperidol Decanoate*,41686.01,76231.91,584,71.38,False
+B,J1640,Panhematin,Hemin,10464205.57,9107188.93,67,156182.17,True
+B,J1642,Heparin Flush,"Heparin Sodium,porcine/PF",19857.66,17827.2,2024,9.81,False
+B,J1643,Heparin Sodium (J1643)*,"Heparin Sodium,porcine*",58242.81,0.0,1018,57.21,False
+B,J1644,Heparin Sodium (J1644)*,"Heparin Sodium,porcine*",168214.69,182122.54,6562,25.63,False
+B,J1645,Fragmin,"Dalteparin Sodium,porcine",11543.76,18279.66,20,577.19,False
+B,J1650,Enoxaparin Sodium*,Enoxaparin Sodium*,44669.78,80041.04,822,54.34,False
+B,J1652,Arixtra*,Fondaparinux Sodium*,2129.82,4918.29,28,76.07,False
+B,J1670,Hypertet*,Tetanus Immune Globulin/PF*,123691.93,194244.11,455,271.85,False
+B,J1720,Solu-Cortef*,HydrocortIsone Sod Succinate*,480302.61,680268.42,7252,66.23,False
+B,J1740,Boniva*,Ibandronate Sodium*,122379.87,228827.13,616,198.67,False
+B,J1743,Elaprase,Idursulfase,3382670.47,1800137.0,0,0.0,False
+B,J1745,Infliximab*,Infliximab*,366670413.5,439364164.7,36967,9918.86,False
+B,J1746,Trogarzo,Ibalizumab-Uiyk,1563018.96,1681553.44,19,82264.16,True
+B,J1747,Spevigo,Spesolimab-Sbzo,4622119.74,0.0,47,98342.97,True
+B,J1750,Infed,Iron Dextran Complex,11137455.18,7509332.39,25311,440.02,False
+B,J1756,Venofer,Iron Sucrose Complex,3011706.71,3100942.78,15093,199.54,False
+B,J1786,Cerezyme,Imiglucerase,44243279.06,43717470.51,140,316023.42,True
+B,J1805,Brevibloc*,Esmolol HCL*,72801.07,0.0,6530,11.15,False
+B,J1806,Esmolol HCL-Water,Esmolol HCL In Sterile Water,18418.3,0.0,152,121.17,False
+B,J1811,Fiasp*,Insulin Aspart (Niacinamide)*,1754311.53,0.0,1562,1123.12,False
+B,J1813,Lyumjev,Insulin Lispro-Aabc,2005639.32,0.0,480,4178.42,False
+B,J1817,Fiasp Penfill*,Insulin Aspart (Niacinamide)*,55491178.1,127065578.1,35179,1577.39,False
+B,J1823,Uplizna,Inebilizumab-Cdon,52835926.5,27573166.54,201,262865.31,True
+B,J1836,Metro IV*,Metronidazole/Sodium Chloride*,28967.15,0.0,16987,1.71,False
+B,J1885,Ketorolac Tromethamine,Ketorolac Tromethamine,950393.54,961583.33,338771,2.81,False
+B,J1920,Labetalol HCL (J1920),Labetalol HCL,52214.51,0.0,34892,1.5,False
+B,J1921,Labetalol HCL (J1921)*,Labetalol HCL*,25384.6,0.0,1492,17.01,False
+B,J1930,Lanreotide Acetate (J1930)*,Lanreotide Acetate*,353743567.9,450101469.2,7615,46453.52,True
+B,J1931,Aldurazyme,Laronidase,784276.9,903984.66,0,0.0,False
+B,J1932,Lanreotide Acetate (J1932),Lanreotide Acetate,56546982.73,10005400.25,1855,30483.55,True
+B,J1939,Bumetanide,Bumetanide,3788.38,0.0,800,4.74,False
+B,J1940,Furosemide,Furosemide,29817.29,40221.77,16747,1.78,False
+B,J1943,Aristada Initio,"Aripiprazole Lauroxil,submicr.",11851.75,12014.6,16,740.73,False
+B,J1944,Aristada,Aripiprazole Lauroxil,1515510.7,1357076.27,211,7182.52,False
+B,J1950,Lupron Depot*,Leuprolide Acetate*,11233616.62,8232154.6,1111,10111.27,False
+B,J1952,Camcevi,Leuprolide Mesylate,30373226.73,4571006.19,9004,3373.3,False
+B,J1953,Keppra*,Levetiracetam*,2801.52,3121.28,135,20.75,False
+B,J1954,Leuprolide Depot,Leuprolide Acetate,2071493.17,0.0,890,2327.52,False
+B,J1955,Carnitor*,Levocarnitine*,3428722.01,11067746.87,1549,2213.51,False
+B,J1956,Levofloxacin*,Levofloxacin*,6664.17,8991.29,876,7.61,False
+B,J1961,Sunlenca,Lenacapavir Sodium,753200.06,0.0,36,20922.22,False
+B,J2002,Lidocaine HCL In 5% Dextrose,Lidocaine HCL/Dextrose 5 %/PF,122.9,0.0,453,0.27,False
+B,J2010,Lincocin*,Lincomycin HCL*,231775.55,268880.65,11186,20.72,False
+B,J2020,Linezolid-0.9% NaCl*,Linezolid In 0.9% Sodium Chlor*,1077.28,8593.54,21,51.3,False
+B,J2060,Ativan*,Lorazepam*,12587.92,13455.72,3752,3.35,False
+B,J2150,Mannitol,Mannitol,16865.1,32028.77,1092,15.44,False
+B,J2175,Demerol*,Meperidine HCL*,35508.38,55045.32,3230,10.99,False
+B,J2182,Nucala,Mepolizumab,267320860.2,232903955.4,8671,30829.3,True
+B,J2184,Meropenem-0.9% NaCl,Meropenem-0.9% Sodium Chloride,5978.54,0.0,155,38.57,False
+B,J2185,Meropenem*,Meropenem*,107558.65,222806.12,997,107.88,False
+B,J2247,Micafungin (J2247),Micafungin Sodium,24097.87,0.0,73,330.11,False
+B,J2248,Micafungin (J2248)*,Micafungin Sodium*,255465.53,206485.36,259,986.35,False
+B,J2250,Midazolam HCL*,Midazolam HCL*,38338.35,53888.25,60753,0.63,False
+B,J2251,Midazolam HCL-0.9% NaCl,Midazolam HCL In 0.9 % NaCl/PF,836.53,0.0,158,5.29,False
+B,J2260,Milrinone In 5% Dextrose*,Milrinone Lactate/D5W*,2770424.76,3969180.44,1661,1667.93,False
+B,J2267,Omvoh*,Mirikizumab-Mrkz*,1145486.68,0.0,54,21212.72,True
+B,J2270,Morphine Sulfate (J2270)*,Morphine Sulfate*,39583.86,42885.07,2893,13.68,False
+B,J2272,Morphine Sulfate (J2272),Morphine Sulfate,355030.85,0.0,34313,10.35,False
+B,J2274,Duramorph*,Morphine Sulfate/PF*,1628553.25,2701029.46,1157,1407.57,False
+B,J2277,Aphexda,Motixafortide Acetate,923386.16,0.0,60,15389.77,False
+B,J2278,Prialt,Ziconotide Acetate,3631398.45,4158857.22,322,11277.63,False
+B,J2280,Avelox IV*,Moxifloxacin-Sod.Chloride(Iso)*,48984.83,15118.31,3400,14.41,False
+B,J2281,Moxifloxacin,"Moxifloxacin/Sod.Ace,sul/Water",837.63,0.0,31,27.02,False
+B,J2300,Nalbuphine HCL,Nalbuphine HCL,5651.26,14736.92,409,13.82,False
+B,J2305,Nitroglycerin*,Nitroglycerin*,42039.91,0.0,3033,13.86,False
+B,J2310,Naloxone HCL*,Naloxone HCL*,1356.0,2459.48,109,12.44,False
+B,J2315,Vivitrol,Naltrexone Microspheres,2611004.36,2478784.66,601,4344.43,False
+B,J2323,Tysabri,Natalizumab,158815402.0,204974045.4,2778,57168.97,True
+B,J2327,Skyrizi*,Risankizumab-Rzaa*,76720174.47,0.0,3490,21982.86,True
+B,J2329,Briumvi,Ublituximab-Xiiy,25523924.03,0.0,518,49273.98,True
+B,J2350,Ocrevus,Ocrelizumab,668719044.2,693652843.9,11764,56844.53,True
+B,J2353,Sandostatin Lar Depot,"Octreotide Acetate,mi-Spheres",450480009.4,457928103.0,8853,50884.45,True
+B,J2354,Octreotide Acetate*,Octreotide Acetate*,46748.7,39135.19,14,3339.19,False
+B,J2356,Tezspire,Tezepelumab-Ekko,218453020.9,31796361.53,7618,28675.9,True
+B,J2357,Xolair,Omalizumab,414887259.8,419951871.5,17605,23566.44,True
+B,J2358,Zyprexa Relprevv,Olanzapine Pamoate,64067.06,231115.72,338,189.55,False
+B,J2359,Olanzapine,Olanzapine,207547.75,0.0,8403,24.7,False
+B,J2360,Orphenadrine Citrate,Orphenadrine Citrate,50769.15,50830.99,3556,14.28,False
+B,J2372,Biorphen,Phenylephrine HCL,8844.26,0.0,1827,4.84,False
+B,J2401,Chloroprocaine HCL*,Chloroprocaine HCL/PF*,12063.11,0.0,905,13.33,False
+B,J2403,Iheezo,Chloroprocaine HCL/PF,47036876.36,0.0,37681,1248.29,False
+B,J2405,Ondansetron HCL (J2405)*,Ondansetron HCL*,184246.16,198621.5,54073,3.41,False
+B,J2406,Kimyrsa,Oritavancin Diphosphate,8603059.87,6048696.28,1154,7454.99,False
+B,J2407,Orbactiv,Oritavancin Diphosphate,1994666.32,3553178.25,336,5936.51,False
+B,J2426,Invega Hafyera (J2426)*,Paliperidone Palmitate*,17552797.92,21139371.59,1716,10228.9,False
+B,J2427,Invega Hafyera (J2427)*,Paliperidone Palmitate*,3572097.5,0.0,229,15598.68,True
+B,J2430,Pamidronate Disodium,Pamidronate Disodium,21383.36,44696.61,281,76.1,False
+B,J2469,Aloxi*,Palonosetron HCL*,2492914.91,3060241.06,47725,52.23,False
+B,J2501,Paricalcitol*,Paricalcitol*,670.39,10.75,14,47.88,False
+B,J2506,Neulasta*,Pegfilgrastim*,92382519.28,341605921.4,34572,2672.18,False
+B,J2507,Krystexxa,Pegloticase,282830139.6,201220453.0,1097,257821.46,True
+B,J2508,Elfabrio,Pegunigalsidase Alfa-Iwxj,4247817.2,0.0,18,235989.84,True
+B,J2540,Penicillin G Potassium*,Penicillin G Potassium*,16798.38,21404.85,141,119.14,False
+B,J2543,Piperacillin-Tazobactam*,Piperacillin Sodium/Tazobactam*,47938.91,73184.06,998,48.03,False
+B,J2545,Nebupent*,Pentamidine Isethionate*,137942.15,172132.46,486,283.83,False
+B,J2550,Phenergan*,Promethazine HCL*,66185.93,83428.71,11901,5.56,False
+B,J2562,Mozobil*,Plerixafor*,6051039.8,22411107.04,1360,4449.29,False
+B,J2597,Ddavp*,Desmopressin Acetate*,355879.56,461488.75,2151,165.45,False
+B,J2598,Vasopressin (J2598)*,Vasopressin*,88718.31,0.0,2457,36.11,False
+B,J2599,Vasopressin (J2599),Vasopressin,621.46,0.0,102,6.09,False
+B,J2675,Progesterone,Progesterone,763.69,868.57,147,5.2,False
+B,J2680,Fluphenazine Decanoate,Fluphenazine Decanoate,21544.12,28090.97,223,96.61,False
+B,J2690,Procainamide HCL,Procainamide HCL,90280.2,5861.84,206,438.25,False
+B,J2700,Oxacillin*,Oxacillin In Dextrose(Iso-Osm)*,5559.52,13647.85,0,0.0,False
+B,J2704,Diprivan*,Propofol*,113209.19,137329.93,30945,3.66,False
+B,J2720,Protamine Sulfate,Protamine Sulfate,2977.66,3072.21,557,5.35,False
+B,J2760,Phentolamine Mesylate,Phentolamine Mesylate,180443.35,187971.88,658,274.23,False
+B,J2765,Metoclopramide HCL,Metoclopramide HCL,4143.02,5129.12,1799,2.3,False
+B,J2777,Vabysmo,Faricimab-Svoa,1918151107.0,169912032.0,172503,11119.52,False
+B,J2778,Lucentis,Ranibizumab,128919304.6,795501258.5,33741,3820.85,False
+B,J2779,Susvimo*,Ranibizumab*,2245603.9,825096.1,195,11515.92,True
+B,J2781,Syfovre,Pegcetacoplan/PF,403855394.8,0.0,29338,13765.61,True
+B,J2782,Izervay,Avacincaptad Pegol Sodium/PF,190365232.8,0.0,18308,10397.93,False
+B,J2783,Elitek,Rasburicase,10616813.93,13330218.62,1455,7296.78,False
+B,J2785,Lexiscan*,Regadenoson*,15267151.38,131026259.1,563958,27.07,False
+B,J2786,Cinqair,Reslizumab,8600042.85,11088288.92,302,28476.96,True
+B,J2790,Hyperrho S-D*,Rho(D) Immune Globulin*,11157.25,17971.91,141,79.13,False
+B,J2791,Rhophylac,Rho(D) Immune Globulin,1723.38,3051.04,28,61.55,False
+B,J2792,Winrho SDF,Rho(D) Immune Globulin/Maltose,295914.62,399561.72,16,18494.66,False
+B,J2794,Risperdal Consta*,Risperidone Microspheres*,1968421.41,2852736.27,263,7484.49,False
+B,J2795,Naropin*,Ropivacaine HCL/PF*,48140.72,48870.13,9909,4.86,False
+B,J2796,NPlate,Romiplostim,362499336.2,283987978.8,6523,55572.49,True
+B,J2798,Perseris,Risperidone,68224.31,56727.43,47,1451.58,False
+B,J2799,Uzedy,Risperidone,100391.21,0.0,41,2448.57,False
+B,J2800,Methocarbamol*,Methocarbamol*,6996.48,7455.37,563,12.43,False
+B,J2805,Kinevac*,Sincalide*,423517.7,372661.33,3409,124.24,False
+B,J2820,Leukine,Sargramostim,1402911.86,1974305.29,198,7085.41,False
+B,J2860,Sylvant,Siltuximab,12646138.12,11681692.14,86,147048.12,True
+B,J2916,Ferrlecit*,Sodium Ferric Gluconat/Sucrose*,250133.17,229902.47,2233,112.02,False
+B,J2919,MethylprednIsolone Sodium Succ*,MethylprednIsolone Sod Succ*,1179259.8,0.0,92927,12.69,False
+B,J2997,Activase*,Alteplase*,19161773.0,39948592.23,37622,509.32,False
+B,J3000,Streptomycin Sulfate,Streptomycin Sulfate,2604.42,0.0,76,34.27,False
+B,J3010,Fentanyl Citrate,Fentanyl Citrate/PF,180780.68,274247.58,37082,4.88,False
+B,J3032,Vyepti,Eptinezumab-Jjmr,70625021.55,25996801.33,6392,11048.97,False
+B,J3055,Talvey,Talquetamab-Tgvs,72228765.09,0.0,692,104376.83,True
+B,J3060,Elelyso,Taliglucerase Alfa,5035065.26,4550834.81,12,419588.77,True
+B,J3090,Sivextro,Tedizolid Phosphate,51551.18,72395.04,28,1841.11,False
+B,J3095,Vibativ,Telavancin HCL,1066665.18,1223976.68,138,7729.46,False
+B,J3101,Tnkase,Tenecteplase,30455381.62,13250569.35,4258,7152.51,False
+B,J3105,Terbutaline Sulfate,Terbutaline Sulfate,214.21,529.27,27,7.93,False
+B,J3111,Evenity (2 Syringes),Romosozumab-Aqqg,639373585.4,297475909.6,52146,12261.22,True
+B,J3121,Testosterone Enanthate,Testosterone Enanthate,21369.61,32325.45,515,41.49,False
+B,J3145,Aveed,Testosterone Undecanoate,19943400.2,16473380.63,3821,5219.42,False
+B,J3230,Chlorpromazine HCL,Chlorpromazine HCL,322.55,262.06,11,29.32,False
+B,J3240,Thyrogen,Thyrotropin Alfa,12348774.67,11964456.51,2930,4214.6,False
+B,J3241,Tepezza,Teprotumumab-Trbw,246465794.9,308126858.0,962,256201.45,True
+B,J3243,Tigecycline*,Tigecycline*,39665.96,80980.65,41,967.46,False
+B,J3245,Ilumya,Tildrakizumab-Asmn,413395381.9,251905420.1,9049,45684.1,True
+B,J3247,Cosentyx,Secukinumab,54225555.05,0.0,3236,16756.97,True
+B,J3250,Tigan,Trimethobenzamide HCL,28583.85,90027.55,339,84.32,False
+B,J3260,Tobramycin Sulfate,Tobramycin Sulfate,67742.48,61825.48,7168,9.45,False
+B,J3262,Actemra (J3262),Tocilizumab,463211739.0,344023635.3,19715,23495.4,True
+B,J3263,Loqtorzi,Toripalimab-Tpzi,2031090.85,0.0,56,36269.48,True
+B,J3285,Remodulin*,Treprostinil Sodium*,121601005.7,130449989.3,909,133774.48,True
+B,J3299,Xipere,Triamcinolone Acetonide/PF,3390119.55,474241.53,1391,2437.18,False
+B,J3301,Kenalog*,Triamcinolone Acetonide*,17462664.16,18860631.78,2201601,7.93,False
+B,J3304,Zilretta,Triamcinolone Acetonide,64847909.81,62805233.64,51173,1267.23,False
+B,J3315,Trelstar,Triptorelin Pamoate,11367887.62,12310846.21,3298,3446.9,False
+B,J3357,Stelara (J3357),Ustekinumab,12233188.15,60909299.51,318,38469.15,True
+B,J3358,Stelara (J3358),Ustekinumab,10295766.21,13109461.84,1908,5396.1,False
+B,J3360,Diazepam,Diazepam,20065.44,23863.15,1310,15.32,False
+B,J3370,Vancomycin*,Vancomycin HCL In 5 % Dextrose*,159481.71,269585.67,5120,31.15,False
+B,J3371,Vancomycin HCL (J3371),Vancomycin HCL,116315.31,0.0,5227,22.25,False
+B,J3372,Vancomycin HCL (J3372),Vancomycin/Water For Inj (Peg),132062.65,0.0,4366,30.25,False
+B,J3380,Entyvio,Vedolizumab,769418664.2,673755474.6,19661,39134.26,True
+B,J3385,Vpriv,Velaglucerase Alfa,32671660.18,28849850.64,107,305342.62,True
+B,J3396,Visudyne,Verteporfin,1580513.96,1812799.96,851,1857.24,False
+B,J3410,Hydroxyzine HCL,Hydroxyzine HCL,8166.46,12405.47,260,31.41,False
+B,J3411,Thiamine HCL,Thiamine HCL,177674.14,680121.69,3903,45.52,False
+B,J3415,Pyridoxine HCL,Pyridoxine HCL (Vitamin B6),1425379.69,2786105.71,5324,267.73,False
+B,J3420,Cyanocobalamin Injection*,Cyanocobalamin (Vitamin B-12)*,1920271.68,2913856.24,365260,5.26,False
+B,J3425,Hydroxocobalamin,Hydroxocobalamin,33.66,0.0,142,0.24,False
+B,J3430,Phytonadione*,Phytonadione (Vit K1)*,5605.37,13693.12,193,29.04,False
+B,J3465,Vfend IV*,Voriconazole*,163.25,3953.24,40,4.08,False
+B,J3473,Hylenex,"Hyaluronidase, Human Recomb.",44112.38,36252.22,359,122.88,False
+B,J3475,Magnesium Sulfate*,Magnesium Sulfate*,256082.83,331697.12,19942,12.84,False
+B,J3480,Dextrose 5%-Potassium Chloride*,Potassium Chloride In D5W*,46566.24,65164.25,11407,4.08,False
+B,J3489,Reclast*,Zoledronic Acid/Mannitol-Water*,4175000.87,4257950.12,96550,43.24,False
+B,J7030,Sodium Chloride (J7030),0.9 % Sodium Chloride,742384.29,679207.95,81898,9.06,False
+B,J7040,Sodium Chloride (J7040),0.9 % Sodium Chloride,260925.03,255581.31,55489,4.7,False
+B,J7042,Dextrose 5%-0.9% NaCl,Dextrose 5 % And 0.9 % NaCl,11732.62,28558.71,2254,5.21,False
+B,J7050,Sodium Chloride (J7050),0.9 % Sodium Chloride,330081.72,334847.19,91268,3.62,False
+B,J7060,Dextrose In Water (J7060),Dextrose 5 % In Water,57680.28,50013.01,3812,15.13,False
+B,J7070,Dextrose In Water (J7070),Dextrose 5 % In Water,6662.44,4417.43,631,10.56,False
+B,J7120,Lactated Ringers,"Ringer's Solution,lactated",48972.38,58423.59,7799,6.28,False
+B,J7170,Hemlibra,Emicizumab-Kxwh,230046953.0,203557787.3,438,525221.35,True
+B,J7171,Adzynma,"Adamts13, Recombinant-Krhn",2135044.98,0.0,19,112370.79,True
+B,J7175,Coagadex,Coagulation Factor X,8740118.35,8767267.74,0,0.0,False
+B,J7177,Fibryga,Fibrinogen,771575.56,87056.24,0,0.0,False
+B,J7178,Riastap,Fibrinogen,269274.99,561241.65,0,0.0,False
+B,J7179,Vonvendi,Von Willebrand Factor,16183475.48,12691079.37,51,317323.05,True
+B,J7180,Corifact,Factor XIII,2917629.48,4753535.24,11,265239.04,True
+B,J7181,Tretten,"Factor XIII A-Subunit,recomb",3882274.13,515557.65,0,0.0,False
+B,J7182,Novoeight,"Antihemoph.FVIII,b-Dom Truncat",1878400.01,8875149.37,14,134171.43,True
+B,J7183,Wilate,Antihemophilic Factor/VWF,4747992.43,5626907.47,49,96897.8,True
+B,J7185,Xyntha*,"Antihemoph.FVIII,b-Domain Del*",7082409.39,7866939.39,60,118040.16,True
+B,J7186,Alphanate (J7186),Antihemophilic Factor/VWF,2883377.9,4185971.92,36,80093.83,True
+B,J7187,Humate-P,Antihemophilic Factor/VWF,31383880.81,27978364.35,331,94815.35,True
+B,J7189,Novoseven RT,"Coagulation Factor VIIA,recomb",67799644.38,61007123.72,97,698965.41,True
+B,J7190,Alphanate (J7190)*,Antihemophilic Factor/VWF*,13832760.95,15001471.31,56,247013.59,True
+B,J7192,Advate*,"Antihemophil.FVIII,full Length*",58263688.18,88706845.09,412,141416.72,True
+B,J7193,Alphanine SD*,Factor IX*,2349251.87,5949985.63,16,146828.24,True
+B,J7194,Bebulin*,"Factor IX Cplx(PCC)no6,3factor*",64042.21,215897.05,0,0.0,False
+B,J7195,Benefix,Factor IX Human Recombinant,36565804.96,41703621.14,217,168506.01,True
+B,J7197,Thrombate III,Antithrombin III (Plasma Der),194398.47,133979.42,0,0.0,False
+B,J7198,Feiba*,Anti-Inhibitor Coagulant Comp.*,7517170.5,15994658.87,134,56098.29,True
+B,J7200,Rixubis,Factor IX Human Recombinant,11433280.77,9791300.66,13,879483.14,True
+B,J7201,Alprolix,"Factor IX Rec, Fc Fusion Protn",63475329.33,58702153.38,84,755658.68,True
+B,J7202,Idelvion,"Factor IX Recom,albumin Fusion",68170317.05,60417525.06,90,757447.97,True
+B,J7203,Rebinyn,"Factor IX Human Rec,pegylated",5316273.58,2669267.09,16,332267.1,True
+B,J7204,Esperoct,"FVIII Rec,b-Dom Trunc Peg-Exei",5251090.4,10635811.91,0,0.0,False
+B,J7205,Eloctate,"Antihemoph.FVIII Rec,fc Fusion",22339973.38,52236677.8,85,262823.22,True
+B,J7207,Adynovate,"Antihemo.FVIII,full Length Peg",12116144.0,26490431.7,45,269247.64,True
+B,J7208,Jivi,"FVIII Rec,b-Dom Delet Peg-Aucl",17427160.04,18399934.5,32,544598.75,True
+B,J7209,Nuwiq,"Antihemoph.FVIII,hek B-Delete",17836566.07,15189471.24,62,287686.55,True
+B,J7210,Afstyla,"Antihem.FVIII,sin-Chn,b-Dm Tru",5088001.04,4959393.45,13,391384.7,True
+B,J7211,Kovaltry,"Antihemophil.FVIII,full Length",16609293.44,6180102.59,102,162836.21,True
+B,J7212,Sevenfact,"Coagulation VIIA,recomb-Jncw",1222586.5,587057.74,0,0.0,False
+B,J7213,IXinity,"Factor IX Human Recomb,thr 148",1800503.42,0.0,0,0.0,False
+B,J7214,Altuviiio,"FVIII Rec,fc-VWF-Xten,bdd-Ehtl",76700767.87,0.0,154,498056.93,True
+B,J7308,Levulan,Aminolevulinic Acid HCL,41988895.13,37902549.73,65877,637.38,False
+B,J7312,Ozurdex,Dexamethasone,47962971.81,52772487.05,15038,3189.45,False
+B,J7313,Iluvien,Fluocinolone Acetonide,8885136.45,10877017.8,792,11218.61,False
+B,J7314,Yutiq,Fluocinolone Acetonide,13688154.11,9370225.25,1218,11238.22,False
+B,J7318,Durolane,"Hyaluronate Sodium, Stabilized",37834813.55,52945713.6,62985,600.7,False
+B,J7320,Genvisc 850,Hyaluronate Sodium,20946653.47,95524198.07,20463,1023.64,False
+B,J7321,Hyalgan*,Hyaluronate Sodium*,23199986.89,19999729.56,54793,423.41,False
+B,J7322,Hymovis,"Hyaluronate,mod.,non-Crosslink",30865643.46,40533685.12,24761,1246.54,False
+B,J7323,Euflexxa,Hyaluronate Sodium,42880243.65,48828968.1,78501,546.24,False
+B,J7324,Orthovisc,Hyaluronate Sodium,31678633.38,40960246.41,52522,603.15,False
+B,J7325,Synvisc*,Hylan G-F 20*,51791562.01,59728789.78,78240,661.96,False
+B,J7326,Gel-One,"Hyaluronate Sod, Cross-Linked",55331728.81,123698904.2,66870,827.45,False
+B,J7327,Monovisc,"Hyaluronate Sodium, Stabilized",71092112.31,63304448.89,64480,1102.55,False
+B,J7328,Gelsyn-3,Hyaluronate Sodium,6489410.61,32361208.94,17469,371.48,False
+B,J7329,Trivisc,Hyaluronate Sodium,24630761.21,43809036.67,30465,808.49,False
+B,J7331,Sodium Hyaluronate*,Hyaluronate Sodium*,6239036.32,8324452.12,7213,864.97,False
+B,J7332,Triluron,Hyaluronate Sodium,10696581.93,16119056.99,11208,954.37,False
+B,J7336,Qutenza,Capsaicin/Skin Cleanser,29534286.0,11137494.75,5271,5603.17,False
+B,J7340,Duopa,Carbidopa/Levodopa,52870157.75,50278780.42,687,76958.02,True
+B,J7345,Ameluz,Aminolevulinic Acid HCL,16012798.8,12034194.5,30905,518.13,False
+B,J7351,Durysta,Bimatoprost,20702804.67,21215842.71,6292,3290.34,False
+B,J7354,Ycanth,Cantharidin,30374.23,0.0,16,1898.39,False
+B,J7402,Sinuva,Mometasone Furoate,150533.19,622254.88,56,2688.09,False
+B,J7500,Azasan*,Azathioprine*,2829038.14,5287898.07,4021,703.57,False
+B,J7502,Cyclosporine (J7502)*,Cyclosporine*,2435628.32,2660798.76,2439,998.62,False
+B,J7503,Envarsus Xr,Tacrolimus,120049348.3,107358458.8,15740,7627.02,False
+B,J7507,Prograf (J7507)*,Tacrolimus*,18108781.96,34850441.14,69185,261.74,False
+B,J7508,Astagraf XL,Tacrolimus,2612579.17,3508022.78,472,5535.13,False
+B,J7509,Medrol*,MethylprednIsolone*,4907.04,7087.8,99,49.57,False
+B,J7510,PrednIsolone*,PrednIsolone*,10311.87,22885.73,397,25.97,False
+B,J7511,Thymoglobulin,"Anti-Thymocyte Globulin,rabbit",1403726.41,2399803.94,218,6439.11,False
+B,J7512,PrednIsone*,PrednIsone*,362956.36,963284.39,44644,8.13,False
+B,J7515,Cyclosporine (J7515)*,Cyclosporine*,5711102.15,5923842.17,5682,1005.12,False
+B,J7517,CELlcept (J7517)*,Mycophenolate Mofetil*,9121575.11,14418498.98,42875,212.75,False
+B,J7518,Mycophenolic Acid*,Mycophenolate Sodium*,17884248.92,49038285.66,31025,576.45,False
+B,J7519,CELlcept (J7519)*,Mycophenolate Mofetil HCL*,4305.88,0.0,24,179.41,False
+B,J7520,Rapamune*,Sirolimus*,4386016.11,8531371.04,6016,729.06,False
+B,J7525,Prograf (J7525),Tacrolimus,25903.96,51979.84,26,996.31,False
+B,J7527,Everolimus*,Everolimus*,12465847.79,27357914.57,2475,5036.71,False
+B,J7605,Arformoterol Tartrate*,Arformoterol Tartrate*,19288949.91,87130822.81,32859,587.02,False
+B,J7606,Formoterol Fumarate*,Formoterol Fumarate*,30611647.76,90165089.45,25955,1179.41,False
+B,J7608,Acetylcysteine,Acetylcysteine,2343146.74,1780683.24,3116,751.97,False
+B,J7611,Albuterol Sulfate (J7611),Albuterol Sulfate,52467.22,144573.53,7077,7.41,False
+B,J7612,Albuterol Sulfate (J7612)*,Albuterol Sulfate*,47368.56,51382.94,831,57.0,False
+B,J7613,Albuterol Sulfate (J7613),Albuterol Sulfate,5543465.77,6480335.53,238260,23.27,False
+B,J7614,Levalbuterol HCL*,Levalbuterol HCL*,471072.91,531335.61,22091,21.32,False
+B,J7620,Ipratropium-Albuterol,Ipratropium/Albuterol Sulfate,10314589.45,9356473.17,233891,44.1,False
+B,J7626,Budesonide*,Budesonide*,34492579.86,36715705.82,102158,337.64,False
+B,J7631,Cromolyn Sodium,Cromolyn Sodium,147003.55,474275.36,316,465.2,False
+B,J7639,Pulmozyme,Dornase Alfa,23180890.12,26071831.38,892,25987.54,True
+B,J7644,Ipratropium Bromide,Ipratropium Bromide,1306423.17,1109103.67,33887,38.55,False
+B,J7674,Provocholine,Methacholine Chloride,75743.29,54574.02,1905,39.76,False
+B,J7677,Yupelri,Revefenacin,175048323.3,155971189.6,29240,5986.6,False
+B,J7682,Bethkis*,Tobramycin*,10153227.17,14068877.86,3533,2873.83,False
+B,J7686,Tyvaso*,Treprostinil*,183021609.3,256380565.7,1226,149283.53,True
+B,J8501,Aprepitant*,Aprepitant*,1326.66,5402.8,0,0.0,False
+B,J8522,Capecitabine*,Capecitabine*,4627.39,0.0,74,62.53,False
+B,J8530,Cyclophosphamide (J8530),Cyclophosphamide,450188.52,558040.03,2244,200.62,False
+B,J8540,Dexamethasone,Dexamethasone,321.53,3005.22,25,12.86,False
+B,J8560,Etoposide,Etoposide,1189451.29,1462133.32,342,3477.93,False
+B,J8610,Methotrexate (J8610)*,Methotrexate Sodium*,3516.73,4295.16,115,30.58,False
+B,J8655,Akynzeo (J8655),Netupitant/Palonosetron HCL,7924.48,15928.62,0,0.0,False
+B,J8670,Varubi,Rolapitant HCL,8967.33,7128.03,18,498.19,False
+B,J8700,Temodar (J8700)*,Temozolomide*,1774809.47,2396763.38,5248,338.19,False
+B,J8705,Hycamtin (J8705),Topotecan HCL,1560166.35,2418145.28,63,24764.55,True
+B,J9000,Adriamycin*,Doxorubicin HCL*,546884.14,561741.89,5216,104.85,False
+B,J9017,Arsenic Trioxide*,Arsenic Trioxide*,1332464.34,1314010.37,177,7528.05,False
+B,J9021,Rylaze,Asparaginase Erwinia-Rywn,876743.53,468526.87,0,0.0,False
+B,J9022,Tecentriq,Atezolizumab,677665952.0,777758574.6,10191,66496.51,True
+B,J9023,Bavencio,Avelumab,97907149.73,111862814.6,1062,92191.29,True
+B,J9025,Azacitidine*,Azacitidine*,6132116.77,26546455.87,3474,1765.15,False
+B,J9027,Clofarabine*,Clofarabine*,14560.62,71036.52,0,0.0,False
+B,J9029,Adstiladrin,Nadofaragene Firadenovec-Vncg,42590424.78,0.0,429,99278.38,True
+B,J9030,BCG (Tice Strain)*,BCG Live*,13229046.33,13814945.58,18713,706.94,False
+B,J9032,Beleodaq,Belinostat,13460107.23,9011479.98,74,181893.34,True
+B,J9033,Bendamustine HCL*,Bendamustine HCL*,6525101.82,11895842.97,926,7046.55,False
+B,J9034,Bendeka,Bendamustine HCL,56240755.65,104836510.8,4066,13831.96,True
+B,J9035,Avastin,Bevacizumab,161538584.4,252453961.6,98961,1632.35,False
+B,J9036,Belrapzo*,Bendamustine HCL*,4595287.77,15568129.34,495,9283.41,False
+B,J9039,Blincyto,Blinatumomab,86227272.78,34078268.71,357,241532.98,True
+B,J9040,Bleomycin Sulfate,Bleomycin Sulfate,51228.14,61977.73,976,52.49,False
+B,J9041,Bortezomib (J9041)*,Bortezomib*,13110747.67,306458971.9,15004,873.82,False
+B,J9042,Adcetris,Brentuximab Vedotin,186976535.4,186209798.7,1363,137180.14,True
+B,J9043,Jevtana,Cabazitaxel,112620292.1,144939321.0,2121,53097.73,True
+B,J9045,Carboplatin*,Carboplatin*,2386740.58,2117127.77,22975,103.88,False
+B,J9047,Kyprolis,Carfilzomib,396705754.3,366748276.1,5806,68326.86,True
+B,J9049,Bortezomib (J9049),Bortezomib,192196.63,0.0,456,421.48,False
+B,J9050,Bicnu*,Carmustine*,147438.17,449580.06,72,2047.75,False
+B,J9055,Erbitux,Cetuximab,157636300.7,153951938.5,3387,46541.57,True
+B,J9056,Vivimusta,Bendamustine HCL,11724322.73,0.0,375,31264.86,True
+B,J9060,Cisplatin,Cisplatin,719808.65,480444.48,6086,118.27,False
+B,J9061,Rybrevant,Amivantamab-Vmjw,70056728.4,20437822.48,839,83500.27,True
+B,J9063,Elahere,Mirvetuximab Soravtansine-Gynx,212956169.5,0.0,1757,121204.42,True
+B,J9065,Cladribine,Cladribine,383433.42,470884.31,368,1041.94,False
+B,J9071,Cyclophosphamide (J9071),Cyclophosphamide,1528335.94,245961.97,1901,803.96,False
+B,J9073,Cyclophosphamide (J9073),Cyclophosphamide,3980501.29,0.0,6766,588.31,False
+B,J9075,Cyclophosphamide (J9075),Cyclophosphamide,7888488.69,0.0,10554,747.44,False
+B,J9100,Cytarabine*,Cytarabine*,7095.03,7940.15,129,55.0,False
+B,J9119,Libtayo,Cemiplimab-Rwlc,348106558.5,203832303.9,5482,63499.92,True
+B,J9120,COsmegen*,Dactinomycin*,137312.73,138230.41,22,6241.49,False
+B,J9130,Dacarbazine,Dacarbazine,68193.48,80988.81,377,180.88,False
+B,J9144,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj,2530411475.0,1576370371.0,26517,95426.01,True
+B,J9145,Darzalex,Daratumumab,149876829.3,318319113.2,2246,66730.56,True
+B,J9150,Daunorubicin HCL,Daunorubicin HCL,4478.78,8320.04,12,373.23,False
+B,J9153,Vyxeos,Daunorubicin/Cytarabine Lipos,5501271.4,6925014.95,101,54468.03,True
+B,J9155,Firmagon,Degarelix Acetate,16959005.61,18550711.48,10573,1603.99,False
+B,J9171,Docetaxel*,Docetaxel*,3356006.55,2051203.09,9011,372.43,False
+B,J9173,Imfinzi,Durvalumab,843071958.2,562741220.7,14791,56998.98,True
+B,J9176,Empliciti,Elotuzumab,83017614.18,98425825.99,1050,79064.39,True
+B,J9177,Padcev,Enfortumab Vedotin-Ejfv,641224461.7,189323880.1,5839,109817.51,True
+B,J9178,Ellence*,Epirubicin HCL*,3936.29,8612.08,27,145.79,False
+B,J9179,Eribulin Mesylate*,Eribulin Mesylate*,26612604.42,42908890.96,1116,23846.42,True
+B,J9181,Etopophos*,Etoposide Phosphate*,586303.24,516168.82,3537,165.76,False
+B,J9185,Fludarabine Phosphate,Fludarabine Phosphate,1417512.18,50289.06,2046,692.82,False
+B,J9190,Adrucil*,Fluorouracil*,3437830.81,2669164.31,31522,109.06,False
+B,J9196,Gemcitabine HCL (J9196),Gemcitabine HCL,1204389.8,0.0,3854,312.5,False
+B,J9200,Floxuridine,Floxuridine,2557715.78,2509.07,183,13976.59,True
+B,J9201,Gemcitabine HCL (J9201)*,Gemcitabine HCL*,1918711.45,2908343.92,12417,154.52,False
+B,J9202,Zoladex,Goserelin Acetate,10305181.13,10966920.22,2048,5031.83,False
+B,J9203,Mylotarg,Gemtuzumab Ozogamicin,2436885.63,3169326.36,91,26778.96,True
+B,J9204,Poteligeo,Mogamulizumab-Kpkc,76324767.86,60408203.86,344,221874.33,True
+B,J9205,Onivyde,Irinotecan Liposomal,87869104.64,63047522.17,2165,40586.19,True
+B,J9206,Camptosar*,Irinotecan HCL*,1645198.53,1632554.07,6928,237.47,False
+B,J9207,IXempra,IXabepilone,2336451.77,4122104.44,94,24855.87,True
+B,J9208,Ifex*,Ifosfamide*,46148.36,77067.2,67,688.78,False
+B,J9209,Mesna*,Mesna*,11453.7,18964.18,99,115.69,False
+B,J9210,Gamifant,Emapalumab-Lzsg,7028970.37,0.0,0,0.0,False
+B,J9217,Eligard*,Leuprolide Acetate*,213221138.5,230053649.2,141546,1506.37,False
+B,J9223,Zepzelca,Lurbinectedin,114942755.8,91837313.21,1956,58764.19,True
+B,J9227,Sarclisa,Isatuximab-Irfc,67948016.56,42512757.04,1082,62798.54,True
+B,J9228,Yervoy,Ipilimumab,508639689.9,443655803.0,8483,59959.88,True
+B,J9229,Besponsa,Inotuzumab Ozogamicin,20718364.76,16719294.65,143,144883.67,True
+B,J9245,Alkeran*,Melphalan HCL*,241857.7,275952.03,235,1029.18,False
+B,J9246,Evomela,Melphalan HCL/Betadex Sbes,645527.19,612417.94,137,4711.88,False
+B,J9260,Methotrexate (J9260)*,Methotrexate Sodium*,103558.72,51646.5,4458,23.23,False
+B,J9261,Arranon*,Nelarabine*,89434.99,403824.4,0,0.0,False
+B,J9263,Oxaliplatin,Oxaliplatin,1436225.46,1355841.71,12069,119.0,False
+B,J9264,Abraxane*,Paclitaxel Protein-Bound*,263102491.1,324160700.2,13324,19746.51,True
+B,J9266,Oncaspar,Pegaspargase,1942321.49,1590703.54,33,58858.23,True
+B,J9267,Paclitaxel,Paclitaxel,1436827.24,1955615.85,15291,93.97,False
+B,J9268,Nipent,Pentostatin,424419.76,393991.45,53,8007.92,False
+B,J9269,Elzonris,Tagraxofusp-Erzs,15033698.91,9179725.66,11,1366699.9,True
+B,J9271,Keytruda,Pembrolizumab,5988521233.0,4935971049.0,75361,79464.46,True
+B,J9272,Jemperli,Dostarlimab-Gxly,142196684.4,4502156.68,1770,80337.11,True
+B,J9273,Tivdak,TIsotumab Vedotin-Tftv,16220712.85,6726327.71,189,85823.88,True
+B,J9274,Kimmtrak,Tebentafusp-Tebn,87087753.75,10129431.24,174,500504.33,True
+B,J9280,Mitomycin*,Mitomycin*,2899249.93,4345827.12,4291,675.66,False
+B,J9281,Jelmyto,Mitomycin,35266740.53,29464809.48,377,93545.73,True
+B,J9286,Columvi,Glofitamab-Gxbm,41100316.28,0.0,280,146786.84,True
+B,J9293,Mitoxantrone HCL,Mitoxantrone HCL,52703.57,99883.85,75,702.71,False
+B,J9294,Pemetrexed (J9294)*,Pemetrexed*,617287.3,0.0,565,1092.54,False
+B,J9297,Pemetrexed Disodium,Pemetrexed Disodium,56716.54,0.0,206,275.32,False
+B,J9298,Opdualag,Nivolumab-Relatlimab-Rmbw,362121215.0,42513402.1,2535,142848.61,True
+B,J9299,Opdivo,Nivolumab,1933800338.0,1849938540.0,26951,71752.45,True
+B,J9301,Gazyva,Obinutuzumab,183518021.5,138720199.7,5252,34942.5,True
+B,J9303,Vectibix,Panitumumab,136930118.6,118238477.6,2636,51946.18,True
+B,J9304,Pemfexy,Pemetrexed,58480775.69,18389655.67,2819,20745.22,True
+B,J9305,Alimta*,Pemetrexed Disodium*,23045559.47,446004779.4,13143,1753.45,False
+B,J9306,Perjeta,Pertuzumab,297110320.0,317335124.4,5766,51527.98,True
+B,J9307,Folotyn*,Pralatrexate*,21273529.66,20225398.36,137,155281.24,True
+B,J9308,Cyramza,Ramucirumab,137755155.7,122952658.8,3080,44725.7,True
+B,J9309,Polivy,Polatuzumab Vedotin-Piiq,201503836.4,66197898.55,3042,66240.58,True
+B,J9311,Rituxan Hycela,"Rituximab/Hyaluronidase,human",49076760.8,57526961.24,2622,18717.3,True
+B,J9312,Rituxan,Rituximab,436980635.1,579169245.2,22261,19629.87,True
+B,J9314,Pemetrexed (J9314),Pemetrexed,318561.21,0.0,70,4550.87,False
+B,J9316,Phesgo,Pertuzumab-Trastuzumab-Hy-Zzxf,124792586.1,58778024.78,2301,54234.07,True
+B,J9317,Trodelvy,Sacituzumab Govitecan-Hziy,272318588.4,156284894.7,3300,82520.78,True
+B,J9319,Istodax*,Romidepsin*,25473022.62,25612146.3,339,75141.66,True
+B,J9321,Epkinly,Epcoritamab-Bysp,53618013.78,0.0,403,133047.18,True
+B,J9325,Imlygic,Talimogene Laherparepvec,29578660.44,25777565.72,444,66618.6,True
+B,J9328,Temodar (J9328),Temozolomide,432699.18,467103.77,11,39336.29,False
+B,J9330,Temsirolimus*,Temsirolimus*,995414.12,1868055.49,96,10368.9,False
+B,J9331,Fyarro,Sirolimus Protein-Bound,7674229.08,1762281.31,34,225712.62,True
+B,J9332,Vyvgart,Efgartigimod Alfa-Fcab,416589120.9,84680123.61,1803,231053.31,True
+B,J9333,Rystiggo,Rozanolixizumab-Noli,30652021.77,0.0,191,160481.79,True
+B,J9334,Vyvgart Hytrulo,Efgartigimod-Hyaluronidas-Qvfc,150829226.0,0.0,902,167216.44,True
+B,J9340,Thiotepa,Thiotepa,179521.07,88754.36,52,3452.33,False
+B,J9345,Zynyz,Retifanlimab-Dlwr,1041751.13,0.0,24,43406.3,True
+B,J9347,Imjudo,Tremelimumab-Actl,48504942.73,0.0,1259,38526.56,True
+B,J9349,Monjuvi,Tafasitamab-Cxix,43139722.86,47897376.83,545,79155.45,True
+B,J9350,Lunsumio,Mosunetuzumab-Axgb,25569691.56,0.0,210,121760.44,True
+B,J9351,Hycamtin (J9351)*,Topotecan HCL*,192745.79,268167.72,358,538.4,False
+B,J9352,Yondelis,Trabectedin,16085534.35,11938777.2,426,37759.47,True
+B,J9353,Margenza,Margetuximab-Cmkb,5279486.03,5879953.01,110,47995.33,True
+B,J9354,Kadcyla,Ado-Trastuzumab Emtansine,142171218.2,170555487.1,2206,64447.52,True
+B,J9355,Herceptin,Trastuzumab,92619459.81,155340135.0,2840,32612.49,True
+B,J9356,Herceptin Hylecta,Trastuzumab-Hyaluronidase-Oysk,26273989.84,23611908.47,920,28558.68,True
+B,J9357,Valrubicin*,Valrubicin*,2086508.93,5164351.09,79,26411.51,True
+B,J9358,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki,581465185.0,257875574.7,8410,69139.74,True
+B,J9359,Zynlonta,Loncastuximab Tesirine-Lpyl,27272264.9,23389056.34,243,112231.54,True
+B,J9360,Vinblastine Sulfate,Vinblastine Sulfate,93958.39,100492.36,407,230.86,False
+B,J9370,Vincasar PFS*,Vincristine Sulfate*,136363.71,126745.48,2667,51.13,False
+B,J9380,Tecvayli,Teclistamab-Cqyv,199895745.7,0.0,1549,129048.25,True
+B,J9381,Tzield,Teplizumab-Mzwv,403714.57,0.0,0,0.0,False
+B,J9390,Navelbine*,Vinorelbine Tartrate*,96367.7,191493.38,368,261.87,False
+B,J9394,Fulvestrant,Fulvestrant,4506277.07,0.0,2044,2204.64,False
+B,J9395,Faslodex*,Fulvestrant*,21891999.45,38648983.04,17770,1231.96,False
+B,J9400,Zaltrap,Ziv-Aflibercept,254570.79,1360530.97,25,10182.83,False
+B,P9041,Albumin (Human)*,Albumin Human*,1484068.29,1500858.6,578,2567.59,False
+B,P9045,Albuked-5*,Albumin Human*,9495519.39,10088553.82,3116,3047.34,False
+B,P9046,Albuked-25 (P9046)*,Albumin Human*,957467.64,482659.7,1091,877.61,False
+B,P9047,Albuked-25 (P9047)*,Albumin Human*,14908461.51,16149142.45,15916,936.7,False
+B,Q0138,Feraheme (Q0138)*,Ferumoxytol*,28273098.53,77305080.16,66394,425.84,False
+B,Q0139,Feraheme (Q0139)*,Ferumoxytol*,186951.61,528773.87,501,373.16,False
+B,Q0162,Ondansetron HCL (Q0162)*,Ondansetron HCL*,995.96,1483.44,242,4.12,False
+B,Q0224,Pemgarda (Eua),Pemivibart,11966553.62,0.0,1152,10387.63,False
+B,Q0249,Actemra (Q0249),Tocilizumab,1510042.6,14206209.07,314,4809.05,False
+B,Q2041,Yescarta,Axicabtagene Ciloleucel,16990614.64,13657223.74,37,459205.8,True
+B,Q2042,Kymriah,Tisagenlecleucel,10678318.77,7304258.92,21,508491.37,True
+B,Q2043,Provenge,Sipuleucel-T/Lactated Ringers,111679073.4,130118799.7,752,148509.41,True
+B,Q2050,Doxil*,Doxorubicin HCL Peg-Liposomal*,14543274.6,23161977.72,5519,2635.13,False
+B,Q2054,Breyanzi,LIsocabtagene Maraleucel,66271183.18,12004321.02,135,490897.65,True
+B,Q2055,Abecma,Idecabtagene Vicleucel,8278522.42,0.0,17,486971.91,True
+B,Q2056,Carvykti,Ciltacabtagene Autoleucel,101838075.2,0.0,201,506657.09,True
+B,Q3027,Avonex*,Interferon Beta-1a*,526607.78,617585.71,0,0.0,False
+B,Q4074,Ventavis,Iloprost Tromethamine,641134.54,5644563.3,0,0.0,False
+B,Q4081,Epogen (Q4081)*,Epoetin Alfa*,4683.52,4885.39,14,334.54,False
+B,Q4101,Apligraf,"Cult Skin Subst,human-Bovine",1020490.04,1692734.34,245,4165.27,False
+B,Q4102,Wound Matrix,"Porcine Submucosa, Fenestrated",142661.82,119485.76,539,264.68,False
+B,Q4104,"Integra bilayer matrix wound dressing (bmwd), per square centimeter",,54449.44,0.0,22,2474.97,False
+B,Q4111,"Gammagraft, per square centimeter",,443.3,2453.32,16,27.71,False
+B,Q4118,"Matristem micromatrix, 1 mg",,29956.13,6782.12,62,483.16,False
+B,Q4121,"Theraskin, per square centimeter",,1650216.34,5143847.03,301,5482.45,False
+B,Q4124,Oasis Ultra*,"Porcine Acell Submucosa,meshed*",8952.87,126127.05,94,95.24,False
+B,Q4132,"Grafix core and grafixpl core, per square centimeter",,1452786.58,14611169.13,173,8397.61,False
+B,Q4133,"Grafix prime, grafixpl prime, stravix and stravixpl, per square centimeter",,7766614.56,17642291.82,909,8544.13,False
+B,Q4137,"Amnioexcel, amnioexcel plus or biodexcel, per square centimeter",,1416920.66,2187145.61,162,8746.42,False
+B,Q4151,"Amnioband or guardian, per square centimeter",,147479.43,1258963.43,37,3985.93,False
+B,Q4154,"Biovance, per square centimeter",,232528.65,308356.7,74,3142.28,False
+B,Q4158,"Kerecis omega3, per square centimeter",,12772993.71,65398450.24,2009,6357.89,False
+B,Q4159,"Affinity, per square centimeter",,15441292.68,70153528.53,1386,11140.9,False
+B,Q4160,"Nushield, per square centimeter",,905260.11,2403125.28,241,3756.27,False
+B,Q4161,"Bio-connekt wound matrix, per square centimeter",,19333839.07,0.0,242,79891.9,True
+B,Q4163,"Woundex, bioskin, per square centimeter",,16135.47,304459.4,0,0.0,False
+B,Q4164,"Helicoll, per square centimeter",,637329040.6,5580090.6,2421,263250.33,True
+B,Q4166,"Cytal, per square centimeter",,92998.19,4881.4,71,1309.83,False
+B,Q4170,"Cygnus, per square centimeter",,26476.83,233837.42,14,1891.2,False
+B,Q4173,"Palingen or palingen xplus, per square centimeter",,5702681.37,59168074.61,189,30172.92,True
+B,Q4180,"Revita, per square centimeter",,25294564.0,41509276.34,1394,18145.31,True
+B,Q4186,"Epifix, per square centimeter",,26377138.48,53951093.65,4014,6571.29,False
+B,Q4187,"Epicord, per square centimeter",,1437687.92,2220664.23,290,4957.54,False
+B,Q4188,"Amnioarmor, per square centimeter",,9330194.4,30937623.57,366,25492.33,True
+B,Q4190,"Artacent ac, per square centimeter",,6449228.12,5744481.25,388,16621.72,True
+B,Q4191,"Restorigin, per square centimeter",,731657089.0,3851167.8,5256,139204.16,True
+B,Q4193,"Coll-e-derm, per square centimeter",,31560894.65,0.0,176,179323.27,True
+B,Q4194,"Novachor, per square centimeter",,55282338.58,30270932.24,3013,18347.94,True
+B,Q4196,"Puraply am, per square centimeter",,9941689.21,25920310.37,1950,5098.3,False
+B,Q4197,"Puraply xt, per square centimeter",,28554053.64,179023961.4,3138,9099.44,False
+B,Q4199,"Cygnus matrix, per square centimeter",,274301.34,2740047.14,28,9796.48,False
+B,Q4201,"Matrion, per square centimeter",,100819.11,925370.64,34,2965.27,False
+B,Q4204,"Xwrap, per square centimeter",,164112934.6,9632362.24,928,176845.83,True
+B,Q4205,"Membrane graft or membrane wrap, per square centimeter",,1442222387.0,12611548.47,10459,137892.95,True
+B,Q4217,"Woundfix, biowound, woundfix plus, biowound plus, woundfix xplus or biowound xplus, per square centimeter",,9055794.39,154896552.3,128,70748.39,True
+B,Q4221,"Amniowrap2, per square centimeter",,184217168.5,2740593.36,1010,182393.24,True
+B,Q4222,"Progenamatrix, per square centimeter",,658451.55,735267.51,93,7080.12,False
+B,Q4225,"Amniobind or dermabind tl, per square centimeter",,23969829.75,644141.41,104,230479.13,True
+B,Q4227,"Amniocore, per square centimeter",,5501051.14,18098852.52,137,40153.66,True
+B,Q4229,"Cogenex amniotic membrane, per square centimeter",,54466113.66,4365223.64,1947,27974.38,True
+B,Q4232,"Corplex, per square centimeter",,89867.06,7987638.82,27,3328.41,False
+B,Q4234,"Xcellerate, per square centimeter",,5582820.63,13599334.29,219,25492.33,True
+B,Q4236,"Carepatch, per square centimeter",,90134199.68,0.0,939,95989.56,True
+B,Q4238,"Derm-maxx, per square centimeter",,204486907.9,0.0,1150,177814.7,True
+B,Q4239,"Amnio-maxx or amnio-maxx lite, per square centimeter",,231657755.9,214639.84,1858,124681.25,True
+B,Q4248,"Dermacyte amniotic membrane allograft, per square centimeter",,30427218.04,29882967.01,795,38273.23,True
+B,Q4252,"Vendaje, per square centimeter",,117413.76,30971198.27,13,9031.83,False
+B,Q4253,"Zenith amniotic membrane, per square centimeter",,5951013.75,468155263.5,120,49591.78,True
+B,Q4256,"Mlg-complete, per square centimeter",,19239283.21,152795.55,142,135487.91,True
+B,Q4257,"Relese, per square centimeter",,25416817.63,0.0,744,34162.39,True
+B,Q4259,"Celera dual layer or celera dual membrane, per square centimeter",,21081649.6,0.0,352,59891.05,True
+B,Q4262,"Dual layer impax membrane, per square centimeter",,318193133.4,0.0,1678,189626.42,True
+B,Q4263,"Surgraft tl, per square centimeter",,13088117.31,0.0,142,92169.84,True
+B,Q4265,"Neostim tl, per square centimeter",,274164180.8,0.0,1202,228090.0,True
+B,Q4266,"Neostim membrane, per square centimeter",,25528423.77,0.0,174,146715.08,True
+B,Q4267,"Neostim dl, per square centimeter",,43836592.28,0.0,341,128553.06,True
+B,Q4268,"Surgraft ft, per square centimeter",,46038605.7,0.0,291,158208.27,True
+B,Q4271,"Complete ft, per square centimeter",,1168304316.0,0.0,5091,229484.25,True
+B,Q4276,"Orion, per square centimeter",,235011956.6,0.0,984,238833.29,True
+B,Q4278,"Epieffect, per square centimeter",,72621239.68,0.0,2385,30449.16,True
+B,Q4279,"Vendaje ac, per square centimeter",,14522354.65,0.0,63,230513.57,True
+B,Q4280,"Xcell amnio matrix, per square centimeter",,26792574.39,0.0,211,126979.03,True
+B,Q4281,"Barrera sl or barrera dl, per square centimeter",,124692859.2,0.0,1047,119095.38,True
+B,Q4282,"Cygnus dual, per square centimeter",,158045687.9,0.0,3107,50867.62,True
+B,Q4283,"Biovance tri-layer or biovance 3l, per square centimeter",,31504799.04,0.0,358,88002.23,True
+B,Q4290,"Membrane wrap-hydro, per square centimeter",,309718502.4,0.0,1807,171399.28,True
+B,Q4294,"Amnio quad-core, per square centimeter",,247672030.5,0.0,1400,176908.59,True
+B,Q4295,"Amnio tri-core amniotic, per square centimeter",,157885019.6,0.0,1143,138132.13,True
+B,Q4296,"Rebound matrix, per square centimeter",,36803966.23,0.0,150,245359.77,True
+B,Q4297,"Emerge matrix, per square centimeter",,16286658.06,0.0,102,159673.12,True
+B,Q4299,"Amnicore pro+, per square centimeter",,281359410.9,0.0,1474,190881.55,True
+B,Q4301,"Activate matrix, per square centimeter",,66941090.94,0.0,84,796917.75,True
+B,Q4303,"Complete aa, per square centimeter",,232898702.6,0.0,548,424997.63,True
+B,Q4304,"Grafix plus, per square centimeter",,40430825.35,0.0,532,75997.79,True
+B,Q4310,"Procenta, per 100 mg",,10760882.42,0.0,136,79124.14,True
+B,Q4332,"Axolotl dualgraft, per square centimeter",,31959514.32,0.0,461,69326.5,True
+B,Q5101,Zarxio,Filgrastim-Sndz,9367244.84,13756899.02,12437,753.18,False
+B,Q5103,Inflectra,Infliximab-Dyyb,21096944.8,73696298.3,6150,3430.4,False
+B,Q5104,Renflexis,Infliximab-Abda,63867860.21,88546140.65,8121,7864.53,False
+B,Q5105,Retacrit (Q5105),Epoetin Alfa-Epbx,440559.61,7560.31,1279,344.46,False
+B,Q5106,Retacrit (Q5106),Epoetin Alfa-Epbx,42430039.04,73065603.97,25212,1682.93,False
+B,Q5107,Mvasi,Bevacizumab-Awwb,141325402.3,205032451.1,13212,10696.75,False
+B,Q5108,Fulphila,Pegfilgrastim-Jmdb,105480640.0,66298444.38,18091,5830.56,False
+B,Q5110,Nivestym,Filgrastim-Aafi,5271910.09,4194131.48,6879,766.38,False
+B,Q5111,Udenyca*,Pegfilgrastim-Cbqv*,91015072.16,88617866.06,16032,5677.09,False
+B,Q5112,Ontruzant,Trastuzumab-Dttb,18977485.54,31856450.36,1844,10291.48,False
+B,Q5113,Herzuma,Trastuzumab-Pkrb,7819988.84,6903289.31,430,18186.02,True
+B,Q5114,Ogivri,Trastuzumab-Dkst,90770180.71,37635757.49,5243,17312.64,True
+B,Q5115,Truxima,Rituximab-Abbs,126751026.8,195508049.2,15052,8420.88,False
+B,Q5116,Trazimera,Trastuzumab-Qyyp,18608785.53,63971431.2,3915,4753.2,False
+B,Q5117,Kanjinti,Trastuzumab-Anns,20532125.76,84560974.15,3365,6101.67,False
+B,Q5118,Zirabev,Bevacizumab-Bvzr,75813626.66,240472910.7,8712,8702.21,False
+B,Q5119,Ruxience,Rituximab-Pvvr,80703615.33,241495185.5,15510,5203.33,False
+B,Q5121,Avsola,Infliximab-Axxq,12486086.61,16848656.7,2335,5347.36,False
+B,Q5122,Nyvepria,Pegfilgrastim-Apgf,9511522.38,52314801.35,3535,2690.67,False
+B,Q5123,Riabni,Rituximab-Arrx,92447259.69,28084382.74,8580,10774.74,False
+B,Q5124,Byooviz,Ranibizumab-Nuna,29305816.68,1094710.83,6422,4563.35,False
+B,Q5125,Releuko,Filgrastim-Ayow,4697487.73,0.0,3486,1347.53,False
+B,Q5126,Alymsys,Bevacizumab-Maly,108437929.8,0.0,4482,24194.09,True
+B,Q5127,Stimufend,Pegfilgrastim-Fpgk,62256489.51,0.0,4512,13797.98,True
+B,Q5128,Cimerli,Ranibizumab-Eqrn,216885671.1,0.0,38028,5703.32,False
+B,Q5129,Vegzelma,Bevacizumab-Adcd,98273819.47,0.0,3803,25841.13,True
+B,Q5130,Fylnetra,Pegfilgrastim-Pbbk,19665731.95,0.0,2428,8099.56,False
+B,Q9950,Lumason,Sulfur Hexafluoride Microsphr,313879.91,323440.36,3798,82.64,False
+B,Q9956,Definity RT*,Perflutren Lipid Microspheres*,709638.46,512080.54,6326,112.18,False
+B,Q9957,Definity*,Perflutren Lipid Microspheres*,3790637.12,3415002.42,47123,80.44,False
+B,Q9958,Cysto-Conray Ii*,Iothalamate Meglumine*,9453.39,10356.44,691,13.68,False
+B,Q9963,Gastrografin*,"Diatrizoate Meglumine, Sodium*",7026.71,8624.12,752,9.34,False
+B,Q9965,Omnipaque,Iohexol,2964639.77,1286522.26,23589,125.68,False
+B,Q9966,Iodixanol (Q9966)*,Iodixanol*,1417934.9,998460.31,139940,10.13,False
+B,Q9967,Iodixanol (Q9967)*,Iodixanol*,12981905.11,10871551.28,922131,14.08,False
+B,Q9991,Sublocade (Q9991),Buprenorphine,1107556.25,943184.48,158,7009.85,False
+B,Q9992,Sublocade (Q9992),Buprenorphine,1177514.28,858600.41,238,4947.54,False

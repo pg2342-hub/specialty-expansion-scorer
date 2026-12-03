@@ -1,0 +1,17 @@
+{
+ "part_d": {
+  "dataset": "Medicare Part D Prescribers - by Provider and Drug : 2024-12-01",
+  "drugs": 632,
+  "national_spend": 118651074385,
+  "visible_spend": 83228802001,
+  "share_visible": 0.7015
+ },
+ "part_b": {
+  "dataset": "Medicare Physician & Other Practitioners - by Provider and Service : 2024-12-01",
+  "drugs": 249,
+  "national_spend": 44315352550,
+  "visible_spend": 7444355166,
+  "share_visible": 0.168,
+  "note": "Part B national spend includes hospital outpatient billing, which the practitioner file does not carry"
+ }
+}

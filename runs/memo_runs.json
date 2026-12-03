@@ -1,0 +1,302 @@
+{
+ "model": "claude-opus-5-5",
+ "runs": [
+  {
+   "run": 1,
+   "memo": {
+    "recommendation": "oncology",
+    "headline": "Enter oncology and hematology next. It has the largest spend of any candidate, near-universal prior authorization, and per-prescriber value that matches our best served specialty.",
+    "reasons": [
+     {
+      "text": "Oncology has the highest composite score of all candidates at 0.89, well ahead of cardiology and pulmonology at 0.73.",
+      "metrics": [
+       "score"
+      ]
+     },
+     {
+      "text": "Spend is $25.2B, about three times our largest served specialty, rheumatology at $8.3B. It is also larger than every other candidate. Most of it runs through Part D ($23.1B), which is where our pharmacy routing and assistance work applies.",
+      "metrics": [
+       "spend",
+       "spend_part_d",
+       "spend_part_b"
+      ]
+     },
+     {
+      "text": "Prior authorization touches 99% of spend. Our core agent workflow is needed on nearly every high-cost script.",
+      "metrics": [
+       "pa_share"
+      ]
+     },
+     {
+      "text": "Per-prescriber spend is $2M, the same as rheumatology. Rheumatology ranks 2 of 16 in our back-test, so oncology looks like the profile where we already perform best.",
+      "metrics": [
+       "per_prescriber",
+       "rank"
+      ]
+     },
+     {
+      "text": "The market is reachable. There are 11,598 prescribers, and 35% of spend sits with the top tenth of them. CA 10%, FL 9%, TX 7%, NY 6% and PA 5% give us a clear geographic starting point.",
+      "metrics": [
+       "prescribers",
+       "top_decile_share",
+       "top_states"
+      ]
+     },
+     {
+      "text": "Growth is 40%. Top drugs Revlimid, Lenalidomide and Imbruvica give drug makers a clear reason to pay.",
+      "metrics": [
+       "growth",
+       "top_drugs"
+      ]
+     }
+    ],
+    "runner_up": {
+     "family": "cardiology",
+     "why_not_first": "Cardiology has the fastest growth at 87% and pa_share of 99%. But its spend is $3.1B across 2,391 prescribers, and its per-prescriber spend is $1M, half of oncology's $2M. It ties pulmonology on score at 0.73, still well below oncology's 0.89."
+    },
+    "risks": [
+     "Oncology has a large base of 11,598 prescribers. Outside the top tenth, the remaining 65% of spend is more spread out and may cost more to reach.",
+     "Revlimid and Lenalidomide both lead the drug list. Spend may shift as generic lenalidomide grows, which could change what drug makers are willing to pay.",
+     "Part B is $2.1B of spend, a larger share than for other candidates. Our Part D-centered workflow may not cover all of it.",
+     "Oncology workflows and urgency may differ from rheumatology, even though the spend profile looks similar."
+    ],
+    "first_30_days": [
+     "Pull the list of top-decile oncology prescribers in CA, FL, TX, NY and PA and pick a pilot set of practices.",
+     "Map the prior authorization and financial assistance steps for Revlimid, Lenalidomide and Imbruvica against our current agent workflows. Note the gaps.",
+     "Open conversations with the makers of Revlimid and Imbruvica about funding the program.",
+     "Decide whether the Part B portion ($2.1B) is in scope at launch or deferred.",
+     "Set success metrics using rheumatology as the benchmark, since both have per-prescriber spend of $2M."
+    ],
+    "change_my_mind": [
+     "If drug makers for the top oncology drugs will not fund the program, cardiology or pulmonology may offer an easier commercial path.",
+     "If oncology prior authorization proves too different from our current workflows to reuse, a closer fit like pulmonology may come first.",
+     "If lenalidomide generic erosion shrinks payable spend sharply, I would re-rank against cardiology's 87% growth.",
+     "If pilot practices in the top states show low adoption within the first months, I would revisit."
+    ]
+   },
+   "meta": {
+    "model": "claude-opus-5-5",
+    "latency_s": 12.57,
+    "cost_usd": 0.0322,
+    "input_tokens": 1833,
+    "output_tokens": 1244
+   },
+   "guard": {
+    "passed": false,
+    "checks": {
+     "pick_is_candidate": true,
+     "runner_up_is_candidate": true,
+     "every_number_sourced": false,
+     "reasons_cite_metrics": false,
+     "no_dashes": true
+    },
+    "bad_numbers": [
+     {
+      "where": "risk 1",
+      "number": "65%"
+     }
+    ],
+    "bad_metrics": [
+     {
+      "reason": 2,
+      "metric": "spend_part_d"
+     },
+     {
+      "reason": 2,
+      "metric": "spend_part_b"
+     },
+     {
+      "reason": 4,
+      "metric": "rank"
+     }
+    ],
+    "numbers_checked": 31
+   }
+  },
+  {
+   "run": 2,
+   "memo": {
+    "recommendation": "oncology",
+    "headline": "Enter oncology and hematology next: it is the largest, most authorization-heavy market on the list, and it looks like rheumatology, our best-performing specialty.",
+    "reasons": [
+     {
+      "text": "Oncology has the top composite score of any candidate at 0.89. The next best are cardiology and pulmonology, both at 0.73.",
+      "metrics": [
+       "score"
+      ]
+     },
+     {
+      "text": "Spend is $25.2B. That is more than three times rheumatology's $8.3B, our largest served market, and larger than all four served specialties combined.",
+      "metrics": [
+       "spend",
+       "rheumatology.spend"
+      ]
+     },
+     {
+      "text": "Nearly every dollar needs prior authorization. The pa_share is 99%, so our core product applies to almost all of the spend.",
+      "metrics": [
+       "pa_share"
+      ]
+     },
+     {
+      "text": "Per-prescriber spend is $2M, the same as rheumatology. Rheumatology ranks 2 of 16 in the back-test, so oncology resembles our strongest existing market.",
+      "metrics": [
+       "per_prescriber",
+       "rheumatology.per_prescriber",
+       "rheumatology.rank"
+      ]
+     },
+     {
+      "text": "The market is concentrated enough to sell into efficiently. 35% of spend sits with the top tenth of prescribers, and CA 10%, FL 9%, TX 7%, NY 6% and PA 5% are the leading states.",
+      "metrics": [
+       "top_decile_share",
+       "top_states"
+      ]
+     },
+     {
+      "text": "Growth is 40%. That is not the fastest on the list, but it applies to the largest base by far.",
+      "metrics": [
+       "growth"
+      ]
+     }
+    ],
+    "runner_up": {
+     "family": "cardiology",
+     "why_not_first": "Cardiology has the fastest growth at 87%, a 99% pa_share and $1M per prescriber. But its spend is $3.1B across 2,391 prescribers, a fraction of oncology's $25.2B, and its score is 0.73 against 0.89."
+    },
+    "risks": [
+     "Oncology has 11,598 prescribers, more than any specialty we serve today. Coverage will take more field and onboarding effort than our current markets.",
+     "Spend is heavily Part D at $23.1B, with $2.1B in Part B. The Part B share may need different workflows than we run now.",
+     "Top drugs include both Revlimid and Lenalidomide. Some spend may shift toward generic versions and change what drug makers will fund.",
+     "High concentration cuts both ways. 35% of spend sits with the top tenth of prescribers, so losing a few large practices would hurt."
+    ],
+    "first_30_days": [
+     "Build a target list of the top tenth of oncology prescribers, starting in CA, FL, TX, NY and PA.",
+     "Open talks with the makers of Revlimid and Imbruvica about funding access support.",
+     "Map how our rheumatology prior authorization and financial assistance workflows transfer to oncology, and list the gaps.",
+     "Scope what Part B handling would require for the $2.1B Part B portion."
+    ],
+    "change_my_mind": [
+     "Drug makers in oncology decline to pay for access services at rates similar to rheumatology.",
+     "Oncology prior authorization proves too specialized to fit our current agents without a major rebuild.",
+     "A deeper look shows cardiology's 87% growth is durable and much cheaper to capture with 2,391 prescribers."
+    ]
+   },
+   "meta": {
+    "model": "claude-opus-5-5",
+    "latency_s": 11.33,
+    "cost_usd": 0.0286,
+    "input_tokens": 1833,
+    "output_tokens": 1062
+   },
+   "guard": {
+    "passed": false,
+    "checks": {
+     "pick_is_candidate": true,
+     "runner_up_is_candidate": true,
+     "every_number_sourced": true,
+     "reasons_cite_metrics": false,
+     "no_dashes": true
+    },
+    "bad_numbers": [],
+    "bad_metrics": [
+     {
+      "reason": 2,
+      "metric": "rheumatology.spend"
+     },
+     {
+      "reason": 4,
+      "metric": "rheumatology.per_prescriber"
+     },
+     {
+      "reason": 4,
+      "metric": "rheumatology.rank"
+     }
+    ],
+    "numbers_checked": 30
+   }
+  },
+  {
+   "run": 3,
+   "memo": {
+    "recommendation": "oncology",
+    "headline": "Enter oncology and hematology next. It has the highest composite score, the largest spend and the strongest per-prescriber value of any candidate.",
+    "reasons": [
+     {
+      "text": "Oncology has the highest composite score of all candidates at 0.89, well ahead of cardiology and pulmonology at 0.73.",
+      "metrics": [
+       "score"
+      ]
+     },
+     {
+      "text": "Spend is $25.2B, about three times primary care at $8.1B and roughly three times our largest served specialty, rheumatology, at $8.3B. Most of it is Part D at $23.1B, which matches the pharmacy routing we already run.",
+      "metrics": [
+       "spend"
+      ]
+     },
+     {
+      "text": "Each prescriber represents $2M, the same as rheumatology, which ranks 2 of 16 in our back-test. Our strongest served market has this same profile.",
+      "metrics": [
+       "per_prescriber"
+      ]
+     },
+     {
+      "text": "Prior authorization touches 99% of spend, so nearly every prescription needs the work our agents do. Growth is 40%.",
+      "metrics": [
+       "pa_share",
+       "growth"
+      ]
+     },
+     {
+      "text": "Demand is concentrated. 35% of spend sits with the top tenth of prescribers, and CA 10%, FL 9%, TX 7%, NY 6% and PA 5% lead by state. A focused sales effort can reach a large share of value quickly.",
+      "metrics": [
+       "top_decile_share",
+       "top_states",
+       "prescribers"
+      ]
+     }
+    ],
+    "runner_up": {
+     "family": "cardiology",
+     "why_not_first": "Cardiology scores 0.73 and has the fastest growth at 87%, with $1M per prescriber across a compact 2,391 prescribers. Its spend is only $3.1B against $25.2B for oncology, so the near-term opportunity is much smaller."
+    },
+    "risks": [
+     "Two of the top three oncology drugs are Revlimid and Lenalidomide, the brand and generic of the same molecule. Drug maker funding may be weaker for generic volume than for branded drugs.",
+     "Oncology workflows and payer rules are complex. They may take longer to automate than the specialties we serve today.",
+     "Part B spend of $2.1B follows a different path than Part D, and our pharmacy routing may not cover it as directly."
+    ],
+    "first_30_days": [
+     "Identify the top tenth of oncology prescribers, starting in CA, FL, TX, NY and PA, and list target practices.",
+     "Open conversations with drug makers behind branded oncology drugs such as Imbruvica to test their willingness to pay.",
+     "Map prior authorization and financial assistance steps for the top drugs and find gaps against our current agents.",
+     "Separate Part D from Part B volume to size what our pharmacy routing can capture at launch."
+    ],
+    "change_my_mind": [
+     "Oncology drug makers decline to fund the service at terms similar to our served specialties.",
+     "Analysis shows that most of the $25.2B is shifting to generic lenalidomide with little manufacturer support.",
+     "Building oncology workflows would take far longer than adding cardiology or pulmonology, which delays revenue."
+    ]
+   },
+   "meta": {
+    "model": "claude-opus-5-5",
+    "latency_s": 14.25,
+    "cost_usd": 0.0369,
+    "input_tokens": 1833,
+    "output_tokens": 1479
+   },
+   "guard": {
+    "passed": true,
+    "checks": {
+     "pick_is_candidate": true,
+     "runner_up_is_candidate": true,
+     "every_number_sourced": true,
+     "reasons_cite_metrics": true,
+     "no_dashes": true
+    },
+    "bad_numbers": [],
+    "bad_metrics": [],
+    "numbers_checked": 25
+   }
+  }
+ ]
+}

@@ -1,0 +1,2447 @@
+{
+ "weights": {
+  "spend": 0.3,
+  "prescribers": 0.2,
+  "per_prescriber": 0.15,
+  "pa_share": 0.25,
+  "growth": 0.1
+ },
+ "min_prescribers": 300,
+ "families": {
+  "allergy_immunology": {
+   "family": "allergy_immunology",
+   "label": "Allergy and immunology",
+   "served": true,
+   "spend": 1157514716,
+   "d_spend": 1026758685,
+   "b_spend": 130756031,
+   "prescribers": 2501,
+   "per_prescriber": 462821,
+   "pa_share": 0.9878,
+   "pa_claims_covered": 0.8172,
+   "growth": 0.4809,
+   "top_drugs": [
+    {
+     "drug": "Dupixent Pen",
+     "part": "D",
+     "spend": 135616744
+    },
+    {
+     "drug": "Takhzyro",
+     "part": "D",
+     "spend": 131344906
+    },
+    {
+     "drug": "Xolair",
+     "part": "D",
+     "spend": 126699363
+    },
+    {
+     "drug": "Dupixent Syringe",
+     "part": "D",
+     "spend": 117991073
+    },
+    {
+     "drug": "Xolair",
+     "part": "B",
+     "spend": 68674726
+    }
+   ]
+  },
+  "endocrinology": {
+   "family": "endocrinology",
+   "label": "Endocrinology and metabolic",
+   "served": false,
+   "spend": 693728919,
+   "d_spend": 670998829,
+   "b_spend": 22730089,
+   "prescribers": 2491,
+   "per_prescriber": 278494,
+   "pa_share": 0.9191,
+   "pa_claims_covered": 0.9291,
+   "growth": 0.6133,
+   "top_drugs": [
+    {
+     "drug": "Strensiq",
+     "part": "D",
+     "spend": 138092205
+    },
+    {
+     "drug": "Korlym",
+     "part": "D",
+     "spend": 128200787
+    },
+    {
+     "drug": "Forteo",
+     "part": "D",
+     "spend": 68860168
+    },
+    {
+     "drug": "Tymlos",
+     "part": "D",
+     "spend": 63465337
+    },
+    {
+     "drug": "Teriparatide",
+     "part": "D",
+     "spend": 56128586
+    }
+   ]
+  },
+  "primary_care": {
+   "family": "primary_care",
+   "label": "Primary care",
+   "served": false,
+   "spend": 8134731889,
+   "d_spend": 7334545832,
+   "b_spend": 800186056,
+   "prescribers": 19851,
+   "per_prescriber": 409790,
+   "pa_share": 0.3917,
+   "pa_claims_covered": 0.9517,
+   "growth": 0.3855,
+   "top_drugs": [
+    {
+     "drug": "Biktarvy",
+     "part": "D",
+     "spend": 1033918456
+    },
+    {
+     "drug": "Humira(Cf) Pen",
+     "part": "D",
+     "spend": 267886848
+    },
+    {
+     "drug": "Enbrel Sureclick",
+     "part": "D",
+     "spend": 204248785
+    },
+    {
+     "drug": "Tivicay",
+     "part": "D",
+     "spend": 194119236
+    },
+    {
+     "drug": "Dovato",
+     "part": "D",
+     "spend": 169577967
+    }
+   ]
+  },
+  "gastroenterology": {
+   "family": "gastroenterology",
+   "label": "Gastroenterology",
+   "served": true,
+   "spend": 1420523615,
+   "d_spend": 1324632237,
+   "b_spend": 95891379,
+   "prescribers": 4886,
+   "per_prescriber": 290733,
+   "pa_share": 0.7378,
+   "pa_claims_covered": 0.9171,
+   "growth": 0.3846,
+   "top_drugs": [
+    {
+     "drug": "Humira(Cf) Pen",
+     "part": "D",
+     "spend": 410996170
+    },
+    {
+     "drug": "Gattex",
+     "part": "D",
+     "spend": 146492880
+    },
+    {
+     "drug": "Skyrizi On-Body",
+     "part": "D",
+     "spend": 140603108
+    },
+    {
+     "drug": "Rinvoq",
+     "part": "D",
+     "spend": 95390820
+    },
+    {
+     "drug": "Epclusa",
+     "part": "D",
+     "spend": 73747317
+    }
+   ]
+  },
+  "oncology": {
+   "family": "oncology",
+   "label": "Oncology and hematology",
+   "served": false,
+   "spend": 25204380274,
+   "d_spend": 23128549013,
+   "b_spend": 2075831261,
+   "prescribers": 11598,
+   "per_prescriber": 2173166,
+   "pa_share": 0.9886,
+   "pa_claims_covered": 0.9375,
+   "growth": 0.3973,
+   "top_drugs": [
+    {
+     "drug": "Revlimid",
+     "part": "D",
+     "spend": 2887480445
+    },
+    {
+     "drug": "Lenalidomide",
+     "part": "D",
+     "spend": 1740599518
+    },
+    {
+     "drug": "Imbruvica",
+     "part": "D",
+     "spend": 1519686225
+    },
+    {
+     "drug": "Xtandi",
+     "part": "D",
+     "spend": 1459766810
+    },
+    {
+     "drug": "Ibrance",
+     "part": "D",
+     "spend": 1302546523
+    }
+   ]
+  },
+  "infectious_disease": {
+   "family": "infectious_disease",
+   "label": "Infectious disease",
+   "served": false,
+   "spend": 2959420850,
+   "d_spend": 2932868915,
+   "b_spend": 26551936,
+   "prescribers": 3836,
+   "per_prescriber": 771486,
+   "pa_share": 0.0094,
+   "pa_claims_covered": 0.9764,
+   "growth": 0.1921,
+   "top_drugs": [
+    {
+     "drug": "Biktarvy",
+     "part": "D",
+     "spend": 1224610398
+    },
+    {
+     "drug": "Tivicay",
+     "part": "D",
+     "spend": 210444132
+    },
+    {
+     "drug": "Triumeq",
+     "part": "D",
+     "spend": 198622140
+    },
+    {
+     "drug": "Genvoya",
+     "part": "D",
+     "spend": 194171678
+    },
+    {
+     "drug": "Dovato",
+     "part": "D",
+     "spend": 182188800
+    }
+   ]
+  },
+  "neurology": {
+   "family": "neurology",
+   "label": "Neurology",
+   "served": false,
+   "spend": 5826954131,
+   "d_spend": 5661949053,
+   "b_spend": 165005078,
+   "prescribers": 7886,
+   "per_prescriber": 738899,
+   "pa_share": 0.7,
+   "pa_claims_covered": 0.7171,
+   "growth": 0.5826,
+   "top_drugs": [
+    {
+     "drug": "Kesimpta Pen",
+     "part": "D",
+     "spend": 376827586
+    },
+    {
+     "drug": "Gammagard Liquid",
+     "part": "D",
+     "spend": 343686594
+    },
+    {
+     "drug": "Gamunex-C",
+     "part": "D",
+     "spend": 333010192
+    },
+    {
+     "drug": "Nuplazid",
+     "part": "D",
+     "spend": 295241390
+    },
+    {
+     "drug": "Radicava Ors",
+     "part": "D",
+     "spend": 284478870
+    }
+   ]
+  },
+  "rheumatology": {
+   "family": "rheumatology",
+   "label": "Rheumatology",
+   "served": true,
+   "spend": 8303826969,
+   "d_spend": 7368137156,
+   "b_spend": 935689813,
+   "prescribers": 4841,
+   "per_prescriber": 1715312,
+   "pa_share": 0.9799,
+   "pa_claims_covered": 0.9677,
+   "growth": 0.343,
+   "top_drugs": [
+    {
+     "drug": "Humira(Cf) Pen",
+     "part": "D",
+     "spend": 1887061041
+    },
+    {
+     "drug": "Enbrel Sureclick",
+     "part": "D",
+     "spend": 1544527449
+    },
+    {
+     "drug": "Rinvoq",
+     "part": "D",
+     "spend": 664305896
+    },
+    {
+     "drug": "Orencia*",
+     "part": "B",
+     "spend": 378713018
+    },
+    {
+     "drug": "Orencia Clickject",
+     "part": "D",
+     "spend": 364952092
+    }
+   ]
+  },
+  "cardiology": {
+   "family": "cardiology",
+   "label": "Cardiology",
+   "served": false,
+   "spend": 3079957974,
+   "d_spend": 3070994560,
+   "b_spend": 8963414,
+   "prescribers": 2391,
+   "per_prescriber": 1288146,
+   "pa_share": 0.9888,
+   "pa_claims_covered": 0.9523,
+   "growth": 0.874,
+   "top_drugs": [
+    {
+     "drug": "Vyndamax",
+     "part": "D",
+     "spend": 1858918148
+    },
+    {
+     "drug": "Opsumit",
+     "part": "D",
+     "spend": 320882031
+    },
+    {
+     "drug": "Adempas",
+     "part": "D",
+     "spend": 189997823
+    },
+    {
+     "drug": "Camzyos",
+     "part": "D",
+     "spend": 179667321
+    },
+    {
+     "drug": "Tyvaso Dpi",
+     "part": "D",
+     "spend": 179417352
+    }
+   ]
+  },
+  "psychiatry": {
+   "family": "psychiatry",
+   "label": "Psychiatry",
+   "served": false,
+   "spend": 2010087530,
+   "d_spend": 2008986009,
+   "b_spend": 1101521,
+   "prescribers": 8514,
+   "per_prescriber": 236092,
+   "pa_share": 0.42,
+   "pa_claims_covered": 0.8713,
+   "growth": 0.2777,
+   "top_drugs": [
+    {
+     "drug": "Invega Sustenna",
+     "part": "D",
+     "spend": 693832251
+    },
+    {
+     "drug": "Ingrezza",
+     "part": "D",
+     "spend": 416643743
+    },
+    {
+     "drug": "Abilify Maintena",
+     "part": "D",
+     "spend": 216494068
+    },
+    {
+     "drug": "Austedo",
+     "part": "D",
+     "spend": 206873951
+    },
+    {
+     "drug": "Invega Trinza",
+     "part": "D",
+     "spend": 117061183
+    }
+   ]
+  },
+  "pulmonology": {
+   "family": "pulmonology",
+   "label": "Pulmonology",
+   "served": false,
+   "spend": 4763375085,
+   "d_spend": 4725316761,
+   "b_spend": 38058325,
+   "prescribers": 6485,
+   "per_prescriber": 734522,
+   "pa_share": 0.9922,
+   "pa_claims_covered": 0.9372,
+   "growth": 0.4603,
+   "top_drugs": [
+    {
+     "drug": "Ofev",
+     "part": "D",
+     "spend": 1472048301
+    },
+    {
+     "drug": "Opsumit",
+     "part": "D",
+     "spend": 621605073
+    },
+    {
+     "drug": "Trikafta",
+     "part": "D",
+     "spend": 454993555
+    },
+    {
+     "drug": "Adempas",
+     "part": "D",
+     "spend": 344370979
+    },
+    {
+     "drug": "Tyvaso Dpi",
+     "part": "D",
+     "spend": 330769583
+    }
+   ]
+  },
+  "urology": {
+   "family": "urology",
+   "label": "Urology",
+   "served": false,
+   "spend": 2144690487,
+   "d_spend": 2137691464,
+   "b_spend": 6999023,
+   "prescribers": 2538,
+   "per_prescriber": 845032,
+   "pa_share": 0.9829,
+   "pa_claims_covered": 0.9947,
+   "growth": 0.5527,
+   "top_drugs": [
+    {
+     "drug": "Xtandi",
+     "part": "D",
+     "spend": 1023198610
+    },
+    {
+     "drug": "Erleada",
+     "part": "D",
+     "spend": 519435830
+    },
+    {
+     "drug": "Orgovyx",
+     "part": "D",
+     "spend": 247214344
+    },
+    {
+     "drug": "Nubeqa",
+     "part": "D",
+     "spend": 193571635
+    },
+    {
+     "drug": "Abiraterone Acetate",
+     "part": "D",
+     "spend": 65769661
+    }
+   ]
+  },
+  "nephrology": {
+   "family": "nephrology",
+   "label": "Nephrology",
+   "served": false,
+   "spend": 566271069,
+   "d_spend": 552561961,
+   "b_spend": 13709109,
+   "prescribers": 3198,
+   "per_prescriber": 177070,
+   "pa_share": 0.2024,
+   "pa_claims_covered": 0.8146,
+   "growth": 0.4382,
+   "top_drugs": [
+    {
+     "drug": "Velphoro",
+     "part": "D",
+     "spend": 221106523
+    },
+    {
+     "drug": "Jynarque",
+     "part": "D",
+     "spend": 66443692
+    },
+    {
+     "drug": "Xphozah",
+     "part": "D",
+     "spend": 51687202
+    },
+    {
+     "drug": "Krystexxa",
+     "part": "D",
+     "spend": 51344508
+    },
+    {
+     "drug": "Filspari",
+     "part": "D",
+     "spend": 12818924
+    }
+   ]
+  },
+  "dermatology": {
+   "family": "dermatology",
+   "label": "Dermatology",
+   "served": true,
+   "spend": 2957575228,
+   "d_spend": 2704764840,
+   "b_spend": 252810388,
+   "prescribers": 7357,
+   "per_prescriber": 402008,
+   "pa_share": 0.9897,
+   "pa_claims_covered": 0.9861,
+   "growth": 0.6412,
+   "top_drugs": [
+    {
+     "drug": "Dupixent Pen",
+     "part": "D",
+     "spend": 599989008
+    },
+    {
+     "drug": "Skyrizi Pen",
+     "part": "D",
+     "spend": 438103050
+    },
+    {
+     "drug": "Humira(Cf) Pen",
+     "part": "D",
+     "spend": 354449715
+    },
+    {
+     "drug": "Otezla",
+     "part": "D",
+     "spend": 291314774
+    },
+    {
+     "drug": "Cosentyx Sensoready (2 Pens)",
+     "part": "D",
+     "spend": 218953943
+    }
+   ]
+  },
+  "obgyn": {
+   "family": "obgyn",
+   "label": "OB/GYN",
+   "served": false,
+   "spend": 65429414,
+   "d_spend": 60750770,
+   "b_spend": 4678644,
+   "prescribers": 204,
+   "per_prescriber": 320732,
+   "pa_share": 0.6185,
+   "pa_claims_covered": 0.9803,
+   "growth": 0.3725,
+   "top_drugs": [
+    {
+     "drug": "Lynparza",
+     "part": "D",
+     "spend": 23570364
+    },
+    {
+     "drug": "Lenvima",
+     "part": "D",
+     "spend": 8887837
+    },
+    {
+     "drug": "Zejula",
+     "part": "D",
+     "spend": 8767415
+    },
+    {
+     "drug": "Biktarvy",
+     "part": "D",
+     "spend": 3455480
+    },
+    {
+     "drug": "Evenity (2 Syringes)",
+     "part": "B",
+     "spend": 2776623
+    }
+   ]
+  },
+  "ent": {
+   "family": "ent",
+   "label": "Ear, nose and throat",
+   "served": false,
+   "spend": 83279006,
+   "d_spend": 75722390,
+   "b_spend": 7556616,
+   "prescribers": 808,
+   "per_prescriber": 103068,
+   "pa_share": 0.9984,
+   "pa_claims_covered": 0.9839,
+   "growth": 0.7854,
+   "top_drugs": [
+    {
+     "drug": "Dupixent Pen",
+     "part": "D",
+     "spend": 45225852
+    },
+    {
+     "drug": "Dupixent Syringe",
+     "part": "D",
+     "spend": 16822060
+    },
+    {
+     "drug": "Nucala",
+     "part": "D",
+     "spend": 4321289
+    },
+    {
+     "drug": "Neostim tl, per square centimeter",
+     "part": "B",
+     "spend": 4042021
+    },
+    {
+     "drug": "Xolair",
+     "part": "D",
+     "spend": 1867168
+    }
+   ]
+  },
+  "ophthalmology": {
+   "family": "ophthalmology",
+   "label": "Ophthalmology",
+   "served": false,
+   "spend": 860246469,
+   "d_spend": 575188776,
+   "b_spend": 285057693,
+   "prescribers": 1574,
+   "per_prescriber": 546535,
+   "pa_share": 0.9685,
+   "pa_claims_covered": 0.6748,
+   "growth": 0.8613,
+   "top_drugs": [
+    {
+     "drug": "Oxervate",
+     "part": "D",
+     "spend": 406169535
+    },
+    {
+     "drug": "Syfovre",
+     "part": "B",
+     "spend": 284951192
+    },
+    {
+     "drug": "Tepezza",
+     "part": "D",
+     "spend": 53657891
+    },
+    {
+     "drug": "Acthar",
+     "part": "D",
+     "spend": 46675405
+    },
+    {
+     "drug": "Humira(Cf) Pen",
+     "part": "D",
+     "spend": 27405508
+    }
+   ]
+  }
+ },
+ "ranks": {
+  "candidates": [
+   {
+    "family": "oncology",
+    "label": "Oncology and hematology",
+    "served": false,
+    "spend": 25204380274,
+    "d_spend": 23128549013,
+    "b_spend": 2075831261,
+    "prescribers": 11598,
+    "per_prescriber": 2173166,
+    "pa_share": 0.9886,
+    "pa_claims_covered": 0.9375,
+    "growth": 0.3973,
+    "top_drugs": [
+     {
+      "drug": "Revlimid",
+      "part": "D",
+      "spend": 2887480445
+     },
+     {
+      "drug": "Lenalidomide",
+      "part": "D",
+      "spend": 1740599518
+     },
+     {
+      "drug": "Imbruvica",
+      "part": "D",
+      "spend": 1519686225
+     },
+     {
+      "drug": "Xtandi",
+      "part": "D",
+      "spend": 1459766810
+     },
+     {
+      "drug": "Ibrance",
+      "part": "D",
+      "spend": 1302546523
+     }
+    ],
+    "norm": {
+     "spend": 1.0,
+     "prescribers": 0.8321,
+     "per_prescriber": 1.0,
+     "pa_share": 0.9901,
+     "growth": 0.3009
+    },
+    "score": 0.894,
+    "rank": 1
+   },
+   {
+    "family": "cardiology",
+    "label": "Cardiology",
+    "served": false,
+    "spend": 3079957974,
+    "d_spend": 3070994560,
+    "b_spend": 8963414,
+    "prescribers": 2391,
+    "per_prescriber": 1288146,
+    "pa_share": 0.9888,
+    "pa_claims_covered": 0.9523,
+    "growth": 0.874,
+    "top_drugs": [
+     {
+      "drug": "Vyndamax",
+      "part": "D",
+      "spend": 1858918148
+     },
+     {
+      "drug": "Opsumit",
+      "part": "D",
+      "spend": 320882031
+     },
+     {
+      "drug": "Adempas",
+      "part": "D",
+      "spend": 189997823
+     },
+     {
+      "drug": "Camzyos",
+      "part": "D",
+      "spend": 179667321
+     },
+     {
+      "drug": "Tyvaso Dpi",
+      "part": "D",
+      "spend": 179417352
+     }
+    ],
+    "norm": {
+     "spend": 0.632,
+     "prescribers": 0.3389,
+     "per_prescriber": 0.8284,
+     "pa_share": 0.9903,
+     "growth": 1.0
+    },
+    "score": 0.7292,
+    "rank": 2
+   },
+   {
+    "family": "pulmonology",
+    "label": "Pulmonology",
+    "served": false,
+    "spend": 4763375085,
+    "d_spend": 4725316761,
+    "b_spend": 38058325,
+    "prescribers": 6485,
+    "per_prescriber": 734522,
+    "pa_share": 0.9922,
+    "pa_claims_covered": 0.9372,
+    "growth": 0.4603,
+    "top_drugs": [
+     {
+      "drug": "Ofev",
+      "part": "D",
+      "spend": 1472048301
+     },
+     {
+      "drug": "Opsumit",
+      "part": "D",
+      "spend": 621605073
+     },
+     {
+      "drug": "Trikafta",
+      "part": "D",
+      "spend": 454993555
+     },
+     {
+      "drug": "Adempas",
+      "part": "D",
+      "spend": 344370979
+     },
+     {
+      "drug": "Tyvaso Dpi",
+      "part": "D",
+      "spend": 330769583
+     }
+    ],
+    "norm": {
+     "spend": 0.7084,
+     "prescribers": 0.6505,
+     "per_prescriber": 0.6442,
+     "pa_share": 0.9937,
+     "growth": 0.3933
+    },
+    "score": 0.727,
+    "rank": 3
+   },
+   {
+    "family": "neurology",
+    "label": "Neurology",
+    "served": false,
+    "spend": 5826954131,
+    "d_spend": 5661949053,
+    "b_spend": 165005078,
+    "prescribers": 7886,
+    "per_prescriber": 738899,
+    "pa_share": 0.7,
+    "pa_claims_covered": 0.7171,
+    "growth": 0.5826,
+    "top_drugs": [
+     {
+      "drug": "Kesimpta Pen",
+      "part": "D",
+      "spend": 376827586
+     },
+     {
+      "drug": "Gammagard Liquid",
+      "part": "D",
+      "spend": 343686594
+     },
+     {
+      "drug": "Gamunex-C",
+      "part": "D",
+      "spend": 333010192
+     },
+     {
+      "drug": "Nuplazid",
+      "part": "D",
+      "spend": 295241390
+     },
+     {
+      "drug": "Radicava Ors",
+      "part": "D",
+      "spend": 284478870
+     }
+    ],
+    "norm": {
+     "spend": 0.7436,
+     "prescribers": 0.7116,
+     "per_prescriber": 0.6461,
+     "pa_share": 0.6983,
+     "growth": 0.5727
+    },
+    "score": 0.6942,
+    "rank": 4
+   },
+   {
+    "family": "urology",
+    "label": "Urology",
+    "served": false,
+    "spend": 2144690487,
+    "d_spend": 2137691464,
+    "b_spend": 6999023,
+    "prescribers": 2538,
+    "per_prescriber": 845032,
+    "pa_share": 0.9829,
+    "pa_claims_covered": 0.9947,
+    "growth": 0.5527,
+    "top_drugs": [
+     {
+      "drug": "Xtandi",
+      "part": "D",
+      "spend": 1023198610
+     },
+     {
+      "drug": "Erleada",
+      "part": "D",
+      "spend": 519435830
+     },
+     {
+      "drug": "Orgovyx",
+      "part": "D",
+      "spend": 247214344
+     },
+     {
+      "drug": "Nubeqa",
+      "part": "D",
+      "spend": 193571635
+     },
+     {
+      "drug": "Abiraterone Acetate",
+      "part": "D",
+      "spend": 65769661
+     }
+    ],
+    "norm": {
+     "spend": 0.5687,
+     "prescribers": 0.3575,
+     "per_prescriber": 0.6902,
+     "pa_share": 0.9843,
+     "growth": 0.5288
+    },
+    "score": 0.6446,
+    "rank": 5
+   },
+   {
+    "family": "primary_care",
+    "label": "Primary care",
+    "served": false,
+    "spend": 8134731889,
+    "d_spend": 7334545832,
+    "b_spend": 800186056,
+    "prescribers": 19851,
+    "per_prescriber": 409790,
+    "pa_share": 0.3917,
+    "pa_claims_covered": 0.9517,
+    "growth": 0.3855,
+    "top_drugs": [
+     {
+      "drug": "Biktarvy",
+      "part": "D",
+      "spend": 1033918456
+     },
+     {
+      "drug": "Humira(Cf) Pen",
+      "part": "D",
+      "spend": 267886848
+     },
+     {
+      "drug": "Enbrel Sureclick",
+      "part": "D",
+      "spend": 204248785
+     },
+     {
+      "drug": "Tivicay",
+      "part": "D",
+      "spend": 194119236
+     },
+     {
+      "drug": "Dovato",
+      "part": "D",
+      "spend": 169577967
+     }
+    ],
+    "norm": {
+     "spend": 0.802,
+     "prescribers": 1.0,
+     "per_prescriber": 0.4528,
+     "pa_share": 0.3866,
+     "growth": 0.2836
+    },
+    "score": 0.6335,
+    "rank": 6
+   },
+   {
+    "family": "ophthalmology",
+    "label": "Ophthalmology",
+    "served": false,
+    "spend": 860246469,
+    "d_spend": 575188776,
+    "b_spend": 285057693,
+    "prescribers": 1574,
+    "per_prescriber": 546535,
+    "pa_share": 0.9685,
+    "pa_claims_covered": 0.6748,
+    "growth": 0.8613,
+    "top_drugs": [
+     {
+      "drug": "Oxervate",
+      "part": "D",
+      "spend": 406169535
+     },
+     {
+      "drug": "Syfovre",
+      "part": "B",
+      "spend": 284951192
+     },
+     {
+      "drug": "Tepezza",
+      "part": "D",
+      "spend": 53657891
+     },
+     {
+      "drug": "Acthar",
+      "part": "D",
+      "spend": 46675405
+     },
+     {
+      "drug": "Humira(Cf) Pen",
+      "part": "D",
+      "spend": 27405508
+     }
+    ],
+    "norm": {
+     "spend": 0.4088,
+     "prescribers": 0.2083,
+     "per_prescriber": 0.5472,
+     "pa_share": 0.9698,
+     "growth": 0.9814
+    },
+    "score": 0.587,
+    "rank": 7
+   },
+   {
+    "family": "endocrinology",
+    "label": "Endocrinology and metabolic",
+    "served": false,
+    "spend": 693728919,
+    "d_spend": 670998829,
+    "b_spend": 22730089,
+    "prescribers": 2491,
+    "per_prescriber": 278494,
+    "pa_share": 0.9191,
+    "pa_claims_covered": 0.9291,
+    "growth": 0.6133,
+    "top_drugs": [
+     {
+      "drug": "Strensiq",
+      "part": "D",
+      "spend": 138092205
+     },
+     {
+      "drug": "Korlym",
+      "part": "D",
+      "spend": 128200787
+     },
+     {
+      "drug": "Forteo",
+      "part": "D",
+      "spend": 68860168
+     },
+     {
+      "drug": "Tymlos",
+      "part": "D",
+      "spend": 63465337
+     },
+     {
+      "drug": "Teriparatide",
+      "part": "D",
+      "spend": 56128586
+     }
+    ],
+    "norm": {
+     "spend": 0.3711,
+     "prescribers": 0.3517,
+     "per_prescriber": 0.3261,
+     "pa_share": 0.9198,
+     "growth": 0.6177
+    },
+    "score": 0.5223,
+    "rank": 8
+   },
+   {
+    "family": "psychiatry",
+    "label": "Psychiatry",
+    "served": false,
+    "spend": 2010087530,
+    "d_spend": 2008986009,
+    "b_spend": 1101521,
+    "prescribers": 8514,
+    "per_prescriber": 236092,
+    "pa_share": 0.42,
+    "pa_claims_covered": 0.8713,
+    "growth": 0.2777,
+    "top_drugs": [
+     {
+      "drug": "Invega Sustenna",
+      "part": "D",
+      "spend": 693832251
+     },
+     {
+      "drug": "Ingrezza",
+      "part": "D",
+      "spend": 416643743
+     },
+     {
+      "drug": "Abilify Maintena",
+      "part": "D",
+      "spend": 216494068
+     },
+     {
+      "drug": "Austedo",
+      "part": "D",
+      "spend": 206873951
+     },
+     {
+      "drug": "Invega Trinza",
+      "part": "D",
+      "spend": 117061183
+     }
+    ],
+    "norm": {
+     "spend": 0.5573,
+     "prescribers": 0.7356,
+     "per_prescriber": 0.2719,
+     "pa_share": 0.4152,
+     "growth": 0.1255
+    },
+    "score": 0.4714,
+    "rank": 9
+   },
+   {
+    "family": "infectious_disease",
+    "label": "Infectious disease",
+    "served": false,
+    "spend": 2959420850,
+    "d_spend": 2932868915,
+    "b_spend": 26551936,
+    "prescribers": 3836,
+    "per_prescriber": 771486,
+    "pa_share": 0.0094,
+    "pa_claims_covered": 0.9764,
+    "growth": 0.1921,
+    "top_drugs": [
+     {
+      "drug": "Biktarvy",
+      "part": "D",
+      "spend": 1224610398
+     },
+     {
+      "drug": "Tivicay",
+      "part": "D",
+      "spend": 210444132
+     },
+     {
+      "drug": "Triumeq",
+      "part": "D",
+      "spend": 198622140
+     },
+     {
+      "drug": "Genvoya",
+      "part": "D",
+      "spend": 194171678
+     },
+     {
+      "drug": "Dovato",
+      "part": "D",
+      "spend": 182188800
+     }
+    ],
+    "norm": {
+     "spend": 0.625,
+     "prescribers": 0.4865,
+     "per_prescriber": 0.6603,
+     "pa_share": 0.0,
+     "growth": 0.0
+    },
+    "score": 0.3838,
+    "rank": 10
+   },
+   {
+    "family": "ent",
+    "label": "Ear, nose and throat",
+    "served": false,
+    "spend": 83279006,
+    "d_spend": 75722390,
+    "b_spend": 7556616,
+    "prescribers": 808,
+    "per_prescriber": 103068,
+    "pa_share": 0.9984,
+    "pa_claims_covered": 0.9839,
+    "growth": 0.7854,
+    "top_drugs": [
+     {
+      "drug": "Dupixent Pen",
+      "part": "D",
+      "spend": 45225852
+     },
+     {
+      "drug": "Dupixent Syringe",
+      "part": "D",
+      "spend": 16822060
+     },
+     {
+      "drug": "Nucala",
+      "part": "D",
+      "spend": 4321289
+     },
+     {
+      "drug": "Neostim tl, per square centimeter",
+      "part": "B",
+      "spend": 4042021
+     },
+     {
+      "drug": "Xolair",
+      "part": "D",
+      "spend": 1867168
+     }
+    ],
+    "norm": {
+     "spend": 0.0,
+     "prescribers": 0.0,
+     "per_prescriber": 0.0,
+     "pa_share": 1.0,
+     "growth": 0.8701
+    },
+    "score": 0.337,
+    "rank": 11
+   },
+   {
+    "family": "nephrology",
+    "label": "Nephrology",
+    "served": false,
+    "spend": 566271069,
+    "d_spend": 552561961,
+    "b_spend": 13709109,
+    "prescribers": 3198,
+    "per_prescriber": 177070,
+    "pa_share": 0.2024,
+    "pa_claims_covered": 0.8146,
+    "growth": 0.4382,
+    "top_drugs": [
+     {
+      "drug": "Velphoro",
+      "part": "D",
+      "spend": 221106523
+     },
+     {
+      "drug": "Jynarque",
+      "part": "D",
+      "spend": 66443692
+     },
+     {
+      "drug": "Xphozah",
+      "part": "D",
+      "spend": 51687202
+     },
+     {
+      "drug": "Krystexxa",
+      "part": "D",
+      "spend": 51344508
+     },
+     {
+      "drug": "Filspari",
+      "part": "D",
+      "spend": 12818924
+     }
+    ],
+    "norm": {
+     "spend": 0.3356,
+     "prescribers": 0.4297,
+     "per_prescriber": 0.1775,
+     "pa_share": 0.1951,
+     "growth": 0.3609
+    },
+    "score": 0.2981,
+    "rank": 12
+   }
+  ],
+  "all": [
+   {
+    "family": "oncology",
+    "label": "Oncology and hematology",
+    "served": false,
+    "spend": 25204380274,
+    "d_spend": 23128549013,
+    "b_spend": 2075831261,
+    "prescribers": 11598,
+    "per_prescriber": 2173166,
+    "pa_share": 0.9886,
+    "pa_claims_covered": 0.9375,
+    "growth": 0.3973,
+    "top_drugs": [
+     {
+      "drug": "Revlimid",
+      "part": "D",
+      "spend": 2887480445
+     },
+     {
+      "drug": "Lenalidomide",
+      "part": "D",
+      "spend": 1740599518
+     },
+     {
+      "drug": "Imbruvica",
+      "part": "D",
+      "spend": 1519686225
+     },
+     {
+      "drug": "Xtandi",
+      "part": "D",
+      "spend": 1459766810
+     },
+     {
+      "drug": "Ibrance",
+      "part": "D",
+      "spend": 1302546523
+     }
+    ],
+    "norm": {
+     "spend": 1.0,
+     "prescribers": 0.8321,
+     "per_prescriber": 1.0,
+     "pa_share": 0.9901,
+     "growth": 0.3009
+    },
+    "score": 0.894,
+    "rank": 1
+   },
+   {
+    "family": "rheumatology",
+    "label": "Rheumatology",
+    "served": true,
+    "spend": 8303826969,
+    "d_spend": 7368137156,
+    "b_spend": 935689813,
+    "prescribers": 4841,
+    "per_prescriber": 1715312,
+    "pa_share": 0.9799,
+    "pa_claims_covered": 0.9677,
+    "growth": 0.343,
+    "top_drugs": [
+     {
+      "drug": "Humira(Cf) Pen",
+      "part": "D",
+      "spend": 1887061041
+     },
+     {
+      "drug": "Enbrel Sureclick",
+      "part": "D",
+      "spend": 1544527449
+     },
+     {
+      "drug": "Rinvoq",
+      "part": "D",
+      "spend": 664305896
+     },
+     {
+      "drug": "Orencia*",
+      "part": "B",
+      "spend": 378713018
+     },
+     {
+      "drug": "Orencia Clickject",
+      "part": "D",
+      "spend": 364952092
+     }
+    ],
+    "norm": {
+     "spend": 0.8056,
+     "prescribers": 0.5592,
+     "per_prescriber": 0.9224,
+     "pa_share": 0.9813,
+     "growth": 0.2213
+    },
+    "score": 0.7593,
+    "rank": 2
+   },
+   {
+    "family": "cardiology",
+    "label": "Cardiology",
+    "served": false,
+    "spend": 3079957974,
+    "d_spend": 3070994560,
+    "b_spend": 8963414,
+    "prescribers": 2391,
+    "per_prescriber": 1288146,
+    "pa_share": 0.9888,
+    "pa_claims_covered": 0.9523,
+    "growth": 0.874,
+    "top_drugs": [
+     {
+      "drug": "Vyndamax",
+      "part": "D",
+      "spend": 1858918148
+     },
+     {
+      "drug": "Opsumit",
+      "part": "D",
+      "spend": 320882031
+     },
+     {
+      "drug": "Adempas",
+      "part": "D",
+      "spend": 189997823
+     },
+     {
+      "drug": "Camzyos",
+      "part": "D",
+      "spend": 179667321
+     },
+     {
+      "drug": "Tyvaso Dpi",
+      "part": "D",
+      "spend": 179417352
+     }
+    ],
+    "norm": {
+     "spend": 0.632,
+     "prescribers": 0.3389,
+     "per_prescriber": 0.8284,
+     "pa_share": 0.9903,
+     "growth": 1.0
+    },
+    "score": 0.7292,
+    "rank": 3
+   },
+   {
+    "family": "pulmonology",
+    "label": "Pulmonology",
+    "served": false,
+    "spend": 4763375085,
+    "d_spend": 4725316761,
+    "b_spend": 38058325,
+    "prescribers": 6485,
+    "per_prescriber": 734522,
+    "pa_share": 0.9922,
+    "pa_claims_covered": 0.9372,
+    "growth": 0.4603,
+    "top_drugs": [
+     {
+      "drug": "Ofev",
+      "part": "D",
+      "spend": 1472048301
+     },
+     {
+      "drug": "Opsumit",
+      "part": "D",
+      "spend": 621605073
+     },
+     {
+      "drug": "Trikafta",
+      "part": "D",
+      "spend": 454993555
+     },
+     {
+      "drug": "Adempas",
+      "part": "D",
+      "spend": 344370979
+     },
+     {
+      "drug": "Tyvaso Dpi",
+      "part": "D",
+      "spend": 330769583
+     }
+    ],
+    "norm": {
+     "spend": 0.7084,
+     "prescribers": 0.6505,
+     "per_prescriber": 0.6442,
+     "pa_share": 0.9937,
+     "growth": 0.3933
+    },
+    "score": 0.727,
+    "rank": 4
+   },
+   {
+    "family": "dermatology",
+    "label": "Dermatology",
+    "served": true,
+    "spend": 2957575228,
+    "d_spend": 2704764840,
+    "b_spend": 252810388,
+    "prescribers": 7357,
+    "per_prescriber": 402008,
+    "pa_share": 0.9897,
+    "pa_claims_covered": 0.9861,
+    "growth": 0.6412,
+    "top_drugs": [
+     {
+      "drug": "Dupixent Pen",
+      "part": "D",
+      "spend": 599989008
+     },
+     {
+      "drug": "Skyrizi Pen",
+      "part": "D",
+      "spend": 438103050
+     },
+     {
+      "drug": "Humira(Cf) Pen",
+      "part": "D",
+      "spend": 354449715
+     },
+     {
+      "drug": "Otezla",
+      "part": "D",
+      "spend": 291314774
+     },
+     {
+      "drug": "Cosentyx Sensoready (2 Pens)",
+      "part": "D",
+      "spend": 218953943
+     }
+    ],
+    "norm": {
+     "spend": 0.6249,
+     "prescribers": 0.69,
+     "per_prescriber": 0.4465,
+     "pa_share": 0.9912,
+     "growth": 0.6586
+    },
+    "score": 0.7061,
+    "rank": 5
+   },
+   {
+    "family": "neurology",
+    "label": "Neurology",
+    "served": false,
+    "spend": 5826954131,
+    "d_spend": 5661949053,
+    "b_spend": 165005078,
+    "prescribers": 7886,
+    "per_prescriber": 738899,
+    "pa_share": 0.7,
+    "pa_claims_covered": 0.7171,
+    "growth": 0.5826,
+    "top_drugs": [
+     {
+      "drug": "Kesimpta Pen",
+      "part": "D",
+      "spend": 376827586
+     },
+     {
+      "drug": "Gammagard Liquid",
+      "part": "D",
+      "spend": 343686594
+     },
+     {
+      "drug": "Gamunex-C",
+      "part": "D",
+      "spend": 333010192
+     },
+     {
+      "drug": "Nuplazid",
+      "part": "D",
+      "spend": 295241390
+     },
+     {
+      "drug": "Radicava Ors",
+      "part": "D",
+      "spend": 284478870
+     }
+    ],
+    "norm": {
+     "spend": 0.7436,
+     "prescribers": 0.7116,
+     "per_prescriber": 0.6461,
+     "pa_share": 0.6983,
+     "growth": 0.5727
+    },
+    "score": 0.6942,
+    "rank": 6
+   },
+   {
+    "family": "urology",
+    "label": "Urology",
+    "served": false,
+    "spend": 2144690487,
+    "d_spend": 2137691464,
+    "b_spend": 6999023,
+    "prescribers": 2538,
+    "per_prescriber": 845032,
+    "pa_share": 0.9829,
+    "pa_claims_covered": 0.9947,
+    "growth": 0.5527,
+    "top_drugs": [
+     {
+      "drug": "Xtandi",
+      "part": "D",
+      "spend": 1023198610
+     },
+     {
+      "drug": "Erleada",
+      "part": "D",
+      "spend": 519435830
+     },
+     {
+      "drug": "Orgovyx",
+      "part": "D",
+      "spend": 247214344
+     },
+     {
+      "drug": "Nubeqa",
+      "part": "D",
+      "spend": 193571635
+     },
+     {
+      "drug": "Abiraterone Acetate",
+      "part": "D",
+      "spend": 65769661
+     }
+    ],
+    "norm": {
+     "spend": 0.5687,
+     "prescribers": 0.3575,
+     "per_prescriber": 0.6902,
+     "pa_share": 0.9843,
+     "growth": 0.5288
+    },
+    "score": 0.6446,
+    "rank": 7
+   },
+   {
+    "family": "primary_care",
+    "label": "Primary care",
+    "served": false,
+    "spend": 8134731889,
+    "d_spend": 7334545832,
+    "b_spend": 800186056,
+    "prescribers": 19851,
+    "per_prescriber": 409790,
+    "pa_share": 0.3917,
+    "pa_claims_covered": 0.9517,
+    "growth": 0.3855,
+    "top_drugs": [
+     {
+      "drug": "Biktarvy",
+      "part": "D",
+      "spend": 1033918456
+     },
+     {
+      "drug": "Humira(Cf) Pen",
+      "part": "D",
+      "spend": 267886848
+     },
+     {
+      "drug": "Enbrel Sureclick",
+      "part": "D",
+      "spend": 204248785
+     },
+     {
+      "drug": "Tivicay",
+      "part": "D",
+      "spend": 194119236
+     },
+     {
+      "drug": "Dovato",
+      "part": "D",
+      "spend": 169577967
+     }
+    ],
+    "norm": {
+     "spend": 0.802,
+     "prescribers": 1.0,
+     "per_prescriber": 0.4528,
+     "pa_share": 0.3866,
+     "growth": 0.2836
+    },
+    "score": 0.6335,
+    "rank": 8
+   },
+   {
+    "family": "ophthalmology",
+    "label": "Ophthalmology",
+    "served": false,
+    "spend": 860246469,
+    "d_spend": 575188776,
+    "b_spend": 285057693,
+    "prescribers": 1574,
+    "per_prescriber": 546535,
+    "pa_share": 0.9685,
+    "pa_claims_covered": 0.6748,
+    "growth": 0.8613,
+    "top_drugs": [
+     {
+      "drug": "Oxervate",
+      "part": "D",
+      "spend": 406169535
+     },
+     {
+      "drug": "Syfovre",
+      "part": "B",
+      "spend": 284951192
+     },
+     {
+      "drug": "Tepezza",
+      "part": "D",
+      "spend": 53657891
+     },
+     {
+      "drug": "Acthar",
+      "part": "D",
+      "spend": 46675405
+     },
+     {
+      "drug": "Humira(Cf) Pen",
+      "part": "D",
+      "spend": 27405508
+     }
+    ],
+    "norm": {
+     "spend": 0.4088,
+     "prescribers": 0.2083,
+     "per_prescriber": 0.5472,
+     "pa_share": 0.9698,
+     "growth": 0.9814
+    },
+    "score": 0.587,
+    "rank": 9
+   },
+   {
+    "family": "allergy_immunology",
+    "label": "Allergy and immunology",
+    "served": true,
+    "spend": 1157514716,
+    "d_spend": 1026758685,
+    "b_spend": 130756031,
+    "prescribers": 2501,
+    "per_prescriber": 462821,
+    "pa_share": 0.9878,
+    "pa_claims_covered": 0.8172,
+    "growth": 0.4809,
+    "top_drugs": [
+     {
+      "drug": "Dupixent Pen",
+      "part": "D",
+      "spend": 135616744
+     },
+     {
+      "drug": "Takhzyro",
+      "part": "D",
+      "spend": 131344906
+     },
+     {
+      "drug": "Xolair",
+      "part": "D",
+      "spend": 126699363
+     },
+     {
+      "drug": "Dupixent Syringe",
+      "part": "D",
+      "spend": 117991073
+     },
+     {
+      "drug": "Xolair",
+      "part": "B",
+      "spend": 68674726
+     }
+    ],
+    "norm": {
+     "spend": 0.4607,
+     "prescribers": 0.3529,
+     "per_prescriber": 0.4927,
+     "pa_share": 0.9893,
+     "growth": 0.4235
+    },
+    "score": 0.5724,
+    "rank": 10
+   },
+   {
+    "family": "gastroenterology",
+    "label": "Gastroenterology",
+    "served": true,
+    "spend": 1420523615,
+    "d_spend": 1324632237,
+    "b_spend": 95891379,
+    "prescribers": 4886,
+    "per_prescriber": 290733,
+    "pa_share": 0.7378,
+    "pa_claims_covered": 0.9171,
+    "growth": 0.3846,
+    "top_drugs": [
+     {
+      "drug": "Humira(Cf) Pen",
+      "part": "D",
+      "spend": 410996170
+     },
+     {
+      "drug": "Gattex",
+      "part": "D",
+      "spend": 146492880
+     },
+     {
+      "drug": "Skyrizi On-Body",
+      "part": "D",
+      "spend": 140603108
+     },
+     {
+      "drug": "Rinvoq",
+      "part": "D",
+      "spend": 95390820
+     },
+     {
+      "drug": "Epclusa",
+      "part": "D",
+      "spend": 73747317
+     }
+    ],
+    "norm": {
+     "spend": 0.4966,
+     "prescribers": 0.5621,
+     "per_prescriber": 0.3402,
+     "pa_share": 0.7365,
+     "growth": 0.2823
+    },
+    "score": 0.5248,
+    "rank": 11
+   },
+   {
+    "family": "endocrinology",
+    "label": "Endocrinology and metabolic",
+    "served": false,
+    "spend": 693728919,
+    "d_spend": 670998829,
+    "b_spend": 22730089,
+    "prescribers": 2491,
+    "per_prescriber": 278494,
+    "pa_share": 0.9191,
+    "pa_claims_covered": 0.9291,
+    "growth": 0.6133,
+    "top_drugs": [
+     {
+      "drug": "Strensiq",
+      "part": "D",
+      "spend": 138092205
+     },
+     {
+      "drug": "Korlym",
+      "part": "D",
+      "spend": 128200787
+     },
+     {
+      "drug": "Forteo",
+      "part": "D",
+      "spend": 68860168
+     },
+     {
+      "drug": "Tymlos",
+      "part": "D",
+      "spend": 63465337
+     },
+     {
+      "drug": "Teriparatide",
+      "part": "D",
+      "spend": 56128586
+     }
+    ],
+    "norm": {
+     "spend": 0.3711,
+     "prescribers": 0.3517,
+     "per_prescriber": 0.3261,
+     "pa_share": 0.9198,
+     "growth": 0.6177
+    },
+    "score": 0.5223,
+    "rank": 12
+   },
+   {
+    "family": "psychiatry",
+    "label": "Psychiatry",
+    "served": false,
+    "spend": 2010087530,
+    "d_spend": 2008986009,
+    "b_spend": 1101521,
+    "prescribers": 8514,
+    "per_prescriber": 236092,
+    "pa_share": 0.42,
+    "pa_claims_covered": 0.8713,
+    "growth": 0.2777,
+    "top_drugs": [
+     {
+      "drug": "Invega Sustenna",
+      "part": "D",
+      "spend": 693832251
+     },
+     {
+      "drug": "Ingrezza",
+      "part": "D",
+      "spend": 416643743
+     },
+     {
+      "drug": "Abilify Maintena",
+      "part": "D",
+      "spend": 216494068
+     },
+     {
+      "drug": "Austedo",
+      "part": "D",
+      "spend": 206873951
+     },
+     {
+      "drug": "Invega Trinza",
+      "part": "D",
+      "spend": 117061183
+     }
+    ],
+    "norm": {
+     "spend": 0.5573,
+     "prescribers": 0.7356,
+     "per_prescriber": 0.2719,
+     "pa_share": 0.4152,
+     "growth": 0.1255
+    },
+    "score": 0.4714,
+    "rank": 13
+   },
+   {
+    "family": "infectious_disease",
+    "label": "Infectious disease",
+    "served": false,
+    "spend": 2959420850,
+    "d_spend": 2932868915,
+    "b_spend": 26551936,
+    "prescribers": 3836,
+    "per_prescriber": 771486,
+    "pa_share": 0.0094,
+    "pa_claims_covered": 0.9764,
+    "growth": 0.1921,
+    "top_drugs": [
+     {
+      "drug": "Biktarvy",
+      "part": "D",
+      "spend": 1224610398
+     },
+     {
+      "drug": "Tivicay",
+      "part": "D",
+      "spend": 210444132
+     },
+     {
+      "drug": "Triumeq",
+      "part": "D",
+      "spend": 198622140
+     },
+     {
+      "drug": "Genvoya",
+      "part": "D",
+      "spend": 194171678
+     },
+     {
+      "drug": "Dovato",
+      "part": "D",
+      "spend": 182188800
+     }
+    ],
+    "norm": {
+     "spend": 0.625,
+     "prescribers": 0.4865,
+     "per_prescriber": 0.6603,
+     "pa_share": 0.0,
+     "growth": 0.0
+    },
+    "score": 0.3838,
+    "rank": 14
+   },
+   {
+    "family": "ent",
+    "label": "Ear, nose and throat",
+    "served": false,
+    "spend": 83279006,
+    "d_spend": 75722390,
+    "b_spend": 7556616,
+    "prescribers": 808,
+    "per_prescriber": 103068,
+    "pa_share": 0.9984,
+    "pa_claims_covered": 0.9839,
+    "growth": 0.7854,
+    "top_drugs": [
+     {
+      "drug": "Dupixent Pen",
+      "part": "D",
+      "spend": 45225852
+     },
+     {
+      "drug": "Dupixent Syringe",
+      "part": "D",
+      "spend": 16822060
+     },
+     {
+      "drug": "Nucala",
+      "part": "D",
+      "spend": 4321289
+     },
+     {
+      "drug": "Neostim tl, per square centimeter",
+      "part": "B",
+      "spend": 4042021
+     },
+     {
+      "drug": "Xolair",
+      "part": "D",
+      "spend": 1867168
+     }
+    ],
+    "norm": {
+     "spend": 0.0,
+     "prescribers": 0.0,
+     "per_prescriber": 0.0,
+     "pa_share": 1.0,
+     "growth": 0.8701
+    },
+    "score": 0.337,
+    "rank": 15
+   },
+   {
+    "family": "nephrology",
+    "label": "Nephrology",
+    "served": false,
+    "spend": 566271069,
+    "d_spend": 552561961,
+    "b_spend": 13709109,
+    "prescribers": 3198,
+    "per_prescriber": 177070,
+    "pa_share": 0.2024,
+    "pa_claims_covered": 0.8146,
+    "growth": 0.4382,
+    "top_drugs": [
+     {
+      "drug": "Velphoro",
+      "part": "D",
+      "spend": 221106523
+     },
+     {
+      "drug": "Jynarque",
+      "part": "D",
+      "spend": 66443692
+     },
+     {
+      "drug": "Xphozah",
+      "part": "D",
+      "spend": 51687202
+     },
+     {
+      "drug": "Krystexxa",
+      "part": "D",
+      "spend": 51344508
+     },
+     {
+      "drug": "Filspari",
+      "part": "D",
+      "spend": 12818924
+     }
+    ],
+    "norm": {
+     "spend": 0.3356,
+     "prescribers": 0.4297,
+     "per_prescriber": 0.1775,
+     "pa_share": 0.1951,
+     "growth": 0.3609
+    },
+    "score": 0.2981,
+    "rank": 16
+   }
+  ]
+ },
+ "targets": {
+  "family": "oncology",
+  "label": "Oncology and hematology",
+  "prescribers": 11598,
+  "top_decile_share": 0.3458,
+  "top_states": [
+   {
+    "state": "CA",
+    "spend": 2526217811,
+    "share": 0.1002
+   },
+   {
+    "state": "FL",
+    "spend": 2302725915,
+    "share": 0.0914
+   },
+   {
+    "state": "TX",
+    "spend": 1846295693,
+    "share": 0.0733
+   },
+   {
+    "state": "NY",
+    "spend": 1431062224,
+    "share": 0.0568
+   },
+   {
+    "state": "PA",
+    "spend": 1154707378,
+    "share": 0.0458
+   },
+   {
+    "state": "OH",
+    "spend": 1104371120,
+    "share": 0.0438
+   },
+   {
+    "state": "IL",
+    "spend": 936228085,
+    "share": 0.0371
+   },
+   {
+    "state": "MI",
+    "spend": 777826327,
+    "share": 0.0309
+   },
+   {
+    "state": "NC",
+    "spend": 758574155,
+    "share": 0.0301
+   },
+   {
+    "state": "GA",
+    "spend": 756387914,
+    "share": 0.03
+   }
+  ],
+  "top_prescribers": [
+   {
+    "initials": "SE",
+    "city": "Overland Park",
+    "state": "KS",
+    "type": "Hematology",
+    "spend": 41587239,
+    "drugs": 8
+   },
+   {
+    "initials": "AC",
+    "city": "Canfield",
+    "state": "OH",
+    "type": "Medical Oncology",
+    "spend": 28273848,
+    "drugs": 44
+   },
+   {
+    "initials": "KK",
+    "city": "Shreveport",
+    "state": "LA",
+    "type": "Hematology-Oncology",
+    "spend": 26440127,
+    "drugs": 47
+   },
+   {
+    "initials": "VH",
+    "city": "Maplewood",
+    "state": "MN",
+    "type": "Hematology-Oncology",
+    "spend": 20573159,
+    "drugs": 22
+   },
+   {
+    "initials": "JW",
+    "city": "Westbrook",
+    "state": "ME",
+    "type": "Hematology-Oncology",
+    "spend": 20528753,
+    "drugs": 20
+   },
+   {
+    "initials": "MD",
+    "city": "Minden",
+    "state": "LA",
+    "type": "Hematology-Oncology",
+    "spend": 20142382,
+    "drugs": 47
+   },
+   {
+    "initials": "VN",
+    "city": "Bakersfield",
+    "state": "CA",
+    "type": "Hematology-Oncology",
+    "spend": 20004089,
+    "drugs": 19
+   },
+   {
+    "initials": "PV",
+    "city": "Chicago",
+    "state": "IL",
+    "type": "Hematology-Oncology",
+    "spend": 19893749,
+    "drugs": 11
+   },
+   {
+    "initials": "BB",
+    "city": "Grand Rapids",
+    "state": "MI",
+    "type": "Hematology-Oncology",
+    "spend": 19579582,
+    "drugs": 22
+   },
+   {
+    "initials": "EG",
+    "city": "Mcallen",
+    "state": "TX",
+    "type": "Hematology-Oncology",
+    "spend": 17880155,
+    "drugs": 30
+   },
+   {
+    "initials": "JB",
+    "city": "Aurora",
+    "state": "CO",
+    "type": "Hematology-Oncology",
+    "spend": 17814365,
+    "drugs": 15
+   },
+   {
+    "initials": "NN",
+    "city": "New York",
+    "state": "NY",
+    "type": "Hematology-Oncology",
+    "spend": 17785266,
+    "drugs": 33
+   },
+   {
+    "initials": "ED",
+    "city": "Bloomfield",
+    "state": "NJ",
+    "type": "Hematology-Oncology",
+    "spend": 17724070,
+    "drugs": 9
+   },
+   {
+    "initials": "BN",
+    "city": "Little Rock",
+    "state": "AR",
+    "type": "Hematology-Oncology",
+    "spend": 17686224,
+    "drugs": 43
+   },
+   {
+    "initials": "KP",
+    "city": "Little Rock",
+    "state": "AR",
+    "type": "Hematology-Oncology",
+    "spend": 17557778,
+    "drugs": 40
+   },
+   {
+    "initials": "JH",
+    "city": "Homewood",
+    "state": "AL",
+    "type": "Medical Oncology",
+    "spend": 17436013,
+    "drugs": 9
+   },
+   {
+    "initials": "EP",
+    "city": "Grand Rapids",
+    "state": "MI",
+    "type": "Hematology-Oncology",
+    "spend": 17157695,
+    "drugs": 17
+   },
+   {
+    "initials": "JM",
+    "city": "Chicago",
+    "state": "IL",
+    "type": "Hematology",
+    "spend": 17153613,
+    "drugs": 10
+   },
+   {
+    "initials": "RN",
+    "city": "Los Angeles",
+    "state": "CA",
+    "type": "Hematology-Oncology",
+    "spend": 16507153,
+    "drugs": 37
+   },
+   {
+    "initials": "SH",
+    "city": "Edmond",
+    "state": "OK",
+    "type": "Medical Oncology",
+    "spend": 16160822,
+    "drugs": 27
+   },
+   {
+    "initials": "TS",
+    "city": "Harlingen",
+    "state": "TX",
+    "type": "Medical Oncology",
+    "spend": 16137440,
+    "drugs": 30
+   },
+   {
+    "initials": "WH",
+    "city": "Knoxville",
+    "state": "TN",
+    "type": "Hematology-Oncology",
+    "spend": 16092471,
+    "drugs": 26
+   },
+   {
+    "initials": "SM",
+    "city": "Guaynabo",
+    "state": "PR",
+    "type": "Hematology-Oncology",
+    "spend": 15980541,
+    "drugs": 26
+   },
+   {
+    "initials": "BB",
+    "city": "Glendale",
+    "state": "CA",
+    "type": "Hematology-Oncology",
+    "spend": 15867559,
+    "drugs": 24
+   },
+   {
+    "initials": "AB",
+    "city": "Jacksonville",
+    "state": "FL",
+    "type": "Hematology-Oncology",
+    "spend": 15778729,
+    "drugs": 13
+   }
+  ]
+ },
+ "unmapped_top": [
+  [
+   "np_pa",
+   18634821963
+  ],
+  [
+   "Podiatry",
+   294726926
+  ],
+  [
+   "Pharmacist",
+   266005775
+  ],
+  [
+   "General Surgery",
+   235615981
+  ],
+  [
+   "Plastic and Reconstructive Surgery",
+   135282522
+  ],
+  [
+   "Student in an Organized Health Care Education/Training Program",
+   115734030
+  ],
+  [
+   "Hospitalist",
+   114893298
+  ],
+  [
+   "Pharmacy",
+   84223662
+  ],
+  [
+   "Medical Genetics and Genomics",
+   75198491
+  ],
+  [
+   "Emergency Medicine",
+   71451084
+  ],
+  [
+   "Micrographic Dermatologic Surgery",
+   65243131
+  ],
+  [
+   "Physical Medicine and Rehabilitation",
+   57517127
+  ],
+  [
+   "Undefined Physician type",
+   25519024
+  ],
+  [
+   "Orthopedic Surgery",
+   23812932
+  ],
+  [
+   "Anesthesiology",
+   20774738
+  ]
+ ],
+ "unmapped_total": 20441163542,
+ "sources": {
+  "spending_partd": {
+   "dataset": "Medicare Part D Spending by Drug : 2024-01-01",
+   "api": "https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data",
+   "year": 2024,
+   "drugs": 3625,
+   "high_cost": 632,
+   "fetched": "2026-12-03"
+  },
+  "spending_partb": {
+   "dataset": "Medicare Part B Spending by Drug : 2024-01-01",
+   "api": "https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data",
+   "year": 2024,
+   "drugs": 799,
+   "high_cost": 249,
+   "fetched": "2026-12-03"
+  },
+  "prescribers_part_d": {
+   "dataset": "Medicare Part D Prescribers - by Provider and Drug : 2024-12-01",
+   "api": "https://data.cms.gov/data-api/v1/dataset/9552739e-3d05-4c1b-8eff-ecabf391e2e5/data",
+   "fetched": "2026-12-03"
+  },
+  "providers_part_b": {
+   "dataset": "Medicare Physician & Other Practitioners - by Provider and Service : 2024-12-01",
+   "api": "https://data.cms.gov/data-api/v1/dataset/92396110-2aed-4d63-a6a2-5d6207d46a29/data",
+   "fetched": "2026-12-03"
+  },
+  "formulary": {
+   "dataset": "Quarterly Prescription Drug Plan Formulary, Pharmacy Network, and Pricing Information : 2026-09-01",
+   "url": "https://data.cms.gov/sites/default/files/2026-10/062e9434-ed9d-4e83-abbd-4d64eb375949/SPUF_2026_20261007.zip",
+   "member": "basic drugs formulary file  PPUF_2026Q3.txt",
+   "formularies": 328,
+   "drugs_matched": 486,
+   "drugs": 632,
+   "fetched": "2026-12-03"
+  }
+ },
+ "coverage": {
+  "part_d": {
+   "dataset": "Medicare Part D Prescribers - by Provider and Drug : 2024-12-01",
+   "drugs": 632,
+   "national_spend": 118651074385,
+   "visible_spend": 83228802001,
+   "share_visible": 0.7015
+  },
+  "part_b": {
+   "dataset": "Medicare Physician & Other Practitioners - by Provider and Service : 2024-12-01",
+   "drugs": 249,
+   "national_spend": 44315352550,
+   "visible_spend": 7444355166,
+   "share_visible": 0.168,
+   "note": "Part B national spend includes hospital outpatient billing, which the practitioner file does not carry"
+  }
+ }
+}

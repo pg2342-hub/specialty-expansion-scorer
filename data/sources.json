@@ -1,0 +1,37 @@
+{
+ "spending_partd": {
+  "dataset": "Medicare Part D Spending by Drug : 2024-01-01",
+  "api": "https://data.cms.gov/data-api/v1/dataset/7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b/data",
+  "year": 2024,
+  "drugs": 3625,
+  "high_cost": 632,
+  "fetched": "2026-12-03"
+ },
+ "spending_partb": {
+  "dataset": "Medicare Part B Spending by Drug : 2024-01-01",
+  "api": "https://data.cms.gov/data-api/v1/dataset/76a714ad-3a2c-43ac-b76d-9dadf8f7d890/data",
+  "year": 2024,
+  "drugs": 799,
+  "high_cost": 249,
+  "fetched": "2026-12-03"
+ },
+ "prescribers_part_d": {
+  "dataset": "Medicare Part D Prescribers - by Provider and Drug : 2024-12-01",
+  "api": "https://data.cms.gov/data-api/v1/dataset/9552739e-3d05-4c1b-8eff-ecabf391e2e5/data",
+  "fetched": "2026-12-03"
+ },
+ "providers_part_b": {
+  "dataset": "Medicare Physician & Other Practitioners - by Provider and Service : 2024-12-01",
+  "api": "https://data.cms.gov/data-api/v1/dataset/92396110-2aed-4d63-a6a2-5d6207d46a29/data",
+  "fetched": "2026-12-03"
+ },
+ "formulary": {
+  "dataset": "Quarterly Prescription Drug Plan Formulary, Pharmacy Network, and Pricing Information : 2026-09-01",
+  "url": "https://data.cms.gov/sites/default/files/2026-10/062e9434-ed9d-4e83-abbd-4d64eb375949/SPUF_2026_20261007.zip",
+  "member": "basic drugs formulary file  PPUF_2026Q3.txt",
+  "formularies": 328,
+  "drugs_matched": 486,
+  "drugs": 632,
+  "fetched": "2026-12-03"
+ }
+}
