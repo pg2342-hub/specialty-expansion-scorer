@@ -127,3 +127,19 @@ def read_csv(path: Path) -> list[dict]:
     opener = gzip.open if path.suffix == ".gz" else open
     with opener(path, "rt", encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
+
+
+def robustness(stats: dict, min_prescribers: int, samples: int = 2000, seed: int = 7) -> dict:
+    """How often each candidate ranks first when the five weights are drawn at random (uniform on the simplex)."""
+    import random
+
+    rnd = random.Random(seed)
+    pool = [s for s in stats.values() if s["prescribers"] >= min_prescribers and not s["served"]]
+    n = normalize(pool)
+    wins = {s["family"]: 0 for s in pool}
+    for _ in range(samples):
+        e = [rnd.expovariate(1.0) for _ in METRICS]
+        w = dict(zip(METRICS, e))
+        best = max(pool, key=lambda s: composite(n[s["family"]], w))
+        wins[best["family"]] += 1
+    return {"samples": samples, "first_share": {f: round(v / samples, 4) for f, v in sorted(wins.items(), key=lambda kv: -kv[1]) if v}}

@@ -60,11 +60,13 @@ def main() -> None:
                             for n in fam_npis[:25]],
     }
     unmapped = sorted(((k, round(v)) for k, v in left.items()), key=lambda kv: -kv[1])
-    out = {"weights": weights, "min_prescribers": min_p, "families": stats, "ranks": ranks, "targets": targets,
+    robust = score.robustness(stats, min_p)
+    out = {"robustness": robust, "weights": weights, "min_prescribers": min_p, "families": stats, "ranks": ranks, "targets": targets,
            "unmapped_top": unmapped[:15], "unmapped_total": round(sum(left.values())),
            "sources": json.loads((D / "sources.json").read_text()),
            "coverage": json.loads((D / "coverage.json").read_text()) if (D / "coverage.json").exists() else {}}
     (D / "scores.json").write_text(json.dumps(out, indent=1))
+    print("robustness:", robust)
     print("candidates:", [(r["label"], r["score"]) for r in ranks["candidates"][:6]])
     print("all (back-test):", [(r["label"], r["score"], "served" if r["served"] else "") for r in ranks["all"][:8]])
 

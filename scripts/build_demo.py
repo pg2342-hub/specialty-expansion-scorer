@@ -99,6 +99,16 @@ def memo_block(runs: dict | None, scores: dict) -> str:
             f'<th>Time</th><th>Cost</th></tr></thead><tbody>{runrows}</tbody></table></div>')
 
 
+def robust_note(scores: dict) -> str:
+    r = scores.get("robustness")
+    if not r:
+        return ""
+    labels = {f: v["label"] for f, v in scores["families"].items()}
+    parts = ", ".join(f"{E(labels[f])} {pct(v)}" for f, v in r["first_share"].items())
+    return (f'<p class="note robust">How sure is the top spot? Across {r["samples"]:,} random sets of weights, the specialty ranked first: '
+            f'<b>{parts}</b>. Cardiology wins when spend per prescriber, prior-auth share and growth carry most of the weight.</p>')
+
+
 def first_try() -> str:
     p = ROOT / "runs" / "first_try" / "memo_runs.json"
     if not p.exists():
@@ -213,6 +223,7 @@ CSS = """
 .kd{background:var(--green)}.kb{background:var(--green-wash);border:1px solid var(--green)}
 tr.sv td{color:var(--ink-2)}
 .two{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:20px}
+.robust{margin:14px 0 0}.robust b{font-weight:500}
 .sub{font:300 20px/1.25 var(--serif);margin:24px 0 6px}.lim{padding-left:20px;max-width:44em;font-size:15px}.lim li{margin-bottom:10px}.lim b{font-weight:500}
 .steps{padding-left:20px;max-width:44em;font-size:15px}.steps li{margin-bottom:10px}
 @media (max-width:1000px){.layout{grid-template-columns:minmax(0,1fr);gap:0}.side{position:static;margin-top:48px}}
@@ -258,6 +269,7 @@ def main() -> None:
 <button type="button" id="reset">Reset to defaults</button></div>
 <div class="board"><h2>Where to go next</h2><div id="rows" aria-live="polite"></div></div>
 </section>
+{robust_note(scores)}
 <div class="layout"><div class="content">
 <section id="spend"><h2>Where the high-cost drugs are</h2>{spend_chart(scored)}</section>
 <section id="memo"><h2>The recommendation</h2>{memo_block(runs, scores)}{first_try()}</section>

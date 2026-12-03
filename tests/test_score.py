@@ -57,3 +57,10 @@ def test_normalize_log_and_missing():
     assert n["a"]["spend"] == 1.0 and n["b"]["spend"] == 0.0
     assert n["a"]["pa_share"] == 0.0  # missing counts as zero
     assert score.composite(n["b"], {"prescribers": 1}) == 1.0
+
+
+def test_robustness_shares_sum_to_one():
+    stats, _ = setup()
+    r = score.robustness(stats, 1, samples=200)
+    assert abs(sum(r["first_share"].values()) - 1) < 1e-6
+    assert set(r["first_share"]) <= {"oncology", "urology"}
