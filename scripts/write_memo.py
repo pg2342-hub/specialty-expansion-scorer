@@ -29,6 +29,8 @@ def main(runs: int = 3) -> None:
         results.append({"run": i, "memo": m, "meta": meta, "guard": g})
         print(f"run {i}: pick={m['recommendation']} guard={'PASS' if g['passed'] else 'FAIL'} "
               f"{meta['latency_s']}s ${meta['cost_usd']}", flush=True)
+        if not g["passed"]:
+            print("   failed:", [k for k, v in g["checks"].items() if not v], g["bad_numbers"], g["bad_metrics"], flush=True)
     (out_dir / "memo_runs.json").write_text(json.dumps({"model": memo.MODEL, "runs": results}, indent=1))
 
 

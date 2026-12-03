@@ -1,1 +1,1 @@
-2026-12-03 first live pull
+2026-12-03 second live pull (demo + guard detail)

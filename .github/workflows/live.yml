@@ -44,6 +44,6 @@ jobs:
         run: |
           git config user.name "Pranav Gudise"
           git config user.email "273664482+pg2342-hub@users.noreply.github.com"
-          git add data runs docs
+          mkdir -p docs runs && git add -A data runs docs
           git commit -m "Record the live CMS pull, scores and memo runs" || echo "nothing to commit"
           git push
