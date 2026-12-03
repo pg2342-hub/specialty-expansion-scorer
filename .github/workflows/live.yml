@@ -1,5 +1,8 @@
 name: live data
 on:
+  push:
+    branches: [main]
+    paths: [".github/live-run.txt"]   # edit this file to start a run without the Actions UI
   workflow_dispatch:
     inputs:
       skip_claude:
